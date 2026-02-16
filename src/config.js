@@ -17,7 +17,8 @@ let config = {
   productionIP: '0.0.0.0', // Ignored in localDev mode
   devIP: '127.0.0.1',
   productionPort: 443, // Ignored in localDev mode
-  devPort: 3000
+  devPort: 3000,
+  appName: 'devrel-tutorial-node-vectorsearch-recommendation'
 }
 
 export default config;

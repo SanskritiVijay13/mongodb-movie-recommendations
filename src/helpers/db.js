@@ -27,6 +27,7 @@ export async function connectDB() {
       connectTimeoutMS: 5000,
       socketTimeoutMS: 45000,
       serverSelectionTimeoutMS: 5000,
+      appName: config.appName
     });
 
     await client.connect();
