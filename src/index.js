@@ -1,3 +1,5 @@
+import dotenv from 'dotenv';
+dotenv.config();
 import express from 'express';
 import cors from 'cors';
 import bodyParser from 'body-parser';
@@ -10,7 +12,8 @@ import getVoyageClient from './helpers/voyageai.js';
 import getMovie from './endpoints/getMovie.js';
 import postViewing from './endpoints/postViewing.js';
 import getRecommendation from './endpoints/getRecommendation.js';
-import findMovieByPlot from './endpoints/findMovieByPlot.js';
+import searchMovies from './endpoints/searchMovies.js';
+import becauseYouWatched from './endpoints/becauseYouWatched.js';
 
 const app = express();
 const ip = config.localDev ? config.devIP : config.productionIP;
@@ -79,7 +82,8 @@ app.use(cors(corsOptions));
 app.get('/movie', getMovie);
 app.post('/viewing', postViewing);
 app.get('/recommendation', getRecommendation);
-app.post('/find-by-plot', findMovieByPlot);
+app.post('/find-by-plot', searchMovies);
+app.post('/because-you-watched', becauseYouWatched);
 
 app.get('/', (request, response) => {
   const status = {

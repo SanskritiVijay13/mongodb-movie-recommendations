@@ -1,0 +1,1730 @@
+[
+  {
+    "query": "friends",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "Friends",
+        "year": 1994,
+        "type": "series",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.703125,
+        "relevance": null
+      },
+      {
+        "title": "St. Elmo's Fire",
+        "year": 1985,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 2,
+        "rerankScore": 0.62890625,
+        "relevance": null
+      },
+      {
+        "title": "The Broken Hearts Club: A Romantic Comedy",
+        "year": 2000,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 3,
+        "rerankScore": 0.5859375,
+        "relevance": null
+      },
+      {
+        "title": "X/Y",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 4,
+        "rerankScore": 0.546875,
+        "relevance": null
+      },
+      {
+        "title": "Went to Coney Island on a Mission from God... Be Back by Five",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 5,
+        "rerankScore": 0.54296875,
+        "relevance": null
+      },
+      {
+        "title": "Gooische Vrouwen II",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 6,
+        "rerankScore": 0.515625,
+        "relevance": null
+      },
+      {
+        "title": "Confession",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 7,
+        "rerankScore": 0.50390625,
+        "relevance": null
+      },
+      {
+        "title": "Let's Be Friends",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 8,
+        "rerankScore": 0.50390625,
+        "relevance": null
+      },
+      {
+        "title": "To Find a Man",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 9,
+        "rerankScore": 0.50390625,
+        "relevance": null
+      },
+      {
+        "title": "Life Partners",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.462890625,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "titanic",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "Titanic",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.7265625,
+        "relevance": null
+      },
+      {
+        "title": "Ghosts of the Abyss",
+        "year": 2003,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 2,
+        "rerankScore": 0.703125,
+        "relevance": null
+      },
+      {
+        "title": "Titanic",
+        "year": 1996,
+        "type": "series",
+        "fusionPosition": 4,
+        "rerankPosition": 3,
+        "rerankScore": 0.69921875,
+        "relevance": null
+      },
+      {
+        "title": "Titanica",
+        "year": 1995,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 4,
+        "rerankScore": 0.66796875,
+        "relevance": null
+      },
+      {
+        "title": "Raise the Titanic",
+        "year": 1980,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 5,
+        "rerankScore": 0.61328125,
+        "relevance": null
+      },
+      {
+        "title": "The Chambermaid on the Titanic",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 6,
+        "rerankScore": 0.60546875,
+        "relevance": null
+      },
+      {
+        "title": "The Big Broadcast of 1938",
+        "year": 1938,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.462890625,
+        "relevance": null
+      },
+      {
+        "title": "And the Ship Sails On",
+        "year": 1983,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 8,
+        "rerankScore": 0.41015625,
+        "relevance": null
+      },
+      {
+        "title": "Poseidon",
+        "year": 2006,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 9,
+        "rerankScore": 0.388671875,
+        "relevance": null
+      },
+      {
+        "title": "The Poseidon Adventure",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.333984375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "interstellar",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "Interstellar",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.7890625,
+        "relevance": null
+      },
+      {
+        "title": "Contact",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 2,
+        "rerankScore": 0.45703125,
+        "relevance": null
+      },
+      {
+        "title": "Ambition",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 3,
+        "rerankScore": 0.431640625,
+        "relevance": null
+      },
+      {
+        "title": "Abiogenesis",
+        "year": 2011,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 4,
+        "rerankScore": 0.41796875,
+        "relevance": null
+      },
+      {
+        "title": "Lost in Space",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 5,
+        "rerankScore": 0.36328125,
+        "relevance": null
+      },
+      {
+        "title": "Space Tourists",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 6,
+        "rerankScore": 0.3515625,
+        "relevance": null
+      },
+      {
+        "title": "Explorers",
+        "year": 1985,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.333984375,
+        "relevance": null
+      },
+      {
+        "title": "Event Horizon",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 8,
+        "rerankScore": 0.326171875,
+        "relevance": null
+      },
+      {
+        "title": "Treasure Planet",
+        "year": 2002,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.314453125,
+        "relevance": null
+      },
+      {
+        "title": "Space Odyssey: Voyage to the Planets",
+        "year": 2004,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 10,
+        "rerankScore": 0.30078125,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "the godfather",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "The Godfather",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.8046875,
+        "relevance": null
+      },
+      {
+        "title": "The Godfather: Part III",
+        "year": 1990,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 2,
+        "rerankScore": 0.68359375,
+        "relevance": null
+      },
+      {
+        "title": "Sarkar",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 3,
+        "rerankScore": 0.625,
+        "relevance": null
+      },
+      {
+        "title": "Mobsters",
+        "year": 1991,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 4,
+        "rerankScore": 0.58203125,
+        "relevance": null
+      },
+      {
+        "title": "The Brotherhood",
+        "year": 1968,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 5,
+        "rerankScore": 0.470703125,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 6,
+        "rerankScore": 0.46875,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 7,
+        "rerankScore": 0.46875,
+        "relevance": null
+      },
+      {
+        "title": "Jane Austen's Mafia!",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 8,
+        "rerankScore": 0.44140625,
+        "relevance": null
+      },
+      {
+        "title": "A Bittersweet Life",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 9,
+        "rerankScore": 0.427734375,
+        "relevance": null
+      },
+      {
+        "title": "A Bronx Tale",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 10,
+        "rerankScore": 0.375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "jurassic park",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "Jurassic Park",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.7890625,
+        "relevance": null
+      },
+      {
+        "title": "The Lost World: Jurassic Park",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 2,
+        "rerankScore": 0.66796875,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic World",
+        "year": 2015,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 3,
+        "rerankScore": 0.63671875,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic Park III",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 4,
+        "rerankScore": 0.6328125,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic Park III",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 5,
+        "rerankScore": 0.6328125,
+        "relevance": null
+      },
+      {
+        "title": "Land of the Lost",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 6,
+        "rerankScore": 0.48046875,
+        "relevance": null
+      },
+      {
+        "title": "The Lost World",
+        "year": 1960,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.4765625,
+        "relevance": null
+      },
+      {
+        "title": "Walking with Dinosaurs 3D",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 8,
+        "rerankScore": 0.353515625,
+        "relevance": null
+      },
+      {
+        "title": "The Land Before Time II: The Great Valley Adventure",
+        "year": 1994,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 9,
+        "rerankScore": 0.30078125,
+        "relevance": null
+      },
+      {
+        "title": "Westworld",
+        "year": 1973,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 10,
+        "rerankScore": 0.265625,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "the dark knight",
+    "queryType": "title",
+    "candidates": [
+      {
+        "title": "The Dark Knight",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.828125,
+        "relevance": null
+      },
+      {
+        "title": "Batman",
+        "year": 1989,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 2,
+        "rerankScore": 0.63671875,
+        "relevance": null
+      },
+      {
+        "title": "The Dark Knight Rises",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 3,
+        "rerankScore": 0.6328125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: The Dark Knight Returns, Part 2",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 4,
+        "rerankScore": 0.6328125,
+        "relevance": null
+      },
+      {
+        "title": "Batman Forever",
+        "year": 1995,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 5,
+        "rerankScore": 0.61328125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: The Dark Knight Returns, Part 1",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 6,
+        "rerankScore": 0.59765625,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Mask of the Phantasm",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 7,
+        "rerankScore": 0.4375,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Gotham Knight",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 8,
+        "rerankScore": 0.392578125,
+        "relevance": null
+      },
+      {
+        "title": "Justice League: Doom",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 9,
+        "rerankScore": 0.384765625,
+        "relevance": null
+      },
+      {
+        "title": "Batman Beyond: Return of the Joker",
+        "year": 2000,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 10,
+        "rerankScore": 0.37109375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "six friends living in new york",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "Friends",
+        "year": 1994,
+        "type": "series",
+        "fusionPosition": 3,
+        "rerankPosition": 1,
+        "rerankScore": 0.86328125,
+        "relevance": null
+      },
+      {
+        "title": "X/Y",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 2,
+        "rerankScore": 0.76171875,
+        "relevance": null
+      },
+      {
+        "title": "Happythankyoumoreplease",
+        "year": 2010,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 3,
+        "rerankScore": 0.7265625,
+        "relevance": null
+      },
+      {
+        "title": "30 Years to Life",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 4,
+        "rerankScore": 0.6953125,
+        "relevance": null
+      },
+      {
+        "title": "Bridge and Tunnel",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 5,
+        "rerankScore": 0.5703125,
+        "relevance": null
+      },
+      {
+        "title": "Metropolitan",
+        "year": 1990,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 6,
+        "rerankScore": 0.55859375,
+        "relevance": null
+      },
+      {
+        "title": "Love! Valour! Compassion!",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 7,
+        "rerankScore": 0.4921875,
+        "relevance": null
+      },
+      {
+        "title": "New York, I Love You",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 8,
+        "rerankScore": 0.37109375,
+        "relevance": null
+      },
+      {
+        "title": "La Ciudad (The City)",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.3671875,
+        "relevance": null
+      },
+      {
+        "title": "La Ciudad (The City)",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 10,
+        "rerankScore": 0.3671875,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "love story on a ship that sinks",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "The Last Voyage",
+        "year": 1960,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 1,
+        "rerankScore": 0.7265625,
+        "relevance": null
+      },
+      {
+        "title": "Titanic",
+        "year": 1996,
+        "type": "series",
+        "fusionPosition": 8,
+        "rerankPosition": 2,
+        "rerankScore": 0.7265625,
+        "relevance": null
+      },
+      {
+        "title": "Survival Island",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 3,
+        "rerankScore": 0.66796875,
+        "relevance": null
+      },
+      {
+        "title": "Survival Island",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 4,
+        "rerankScore": 0.66796875,
+        "relevance": null
+      },
+      {
+        "title": "Survival Island",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 5,
+        "rerankScore": 0.66796875,
+        "relevance": null
+      },
+      {
+        "title": "Iron Island",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 6,
+        "rerankScore": 0.64453125,
+        "relevance": null
+      },
+      {
+        "title": "Voyager",
+        "year": 1991,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 7,
+        "rerankScore": 0.59375,
+        "relevance": null
+      },
+      {
+        "title": "The Poseidon Adventure",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 8,
+        "rerankScore": 0.55078125,
+        "relevance": null
+      },
+      {
+        "title": "s/y Glèdjen",
+        "year": 1989,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.546875,
+        "relevance": null
+      },
+      {
+        "title": "Message in a Bottle",
+        "year": 1999,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 10,
+        "rerankScore": 0.51953125,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "astronauts travel through a wormhole to save humanity",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "Farscape: The Peacekeeper Wars",
+        "year": 2004,
+        "type": "series",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.6640625,
+        "relevance": null
+      },
+      {
+        "title": "Interstellar",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 2,
+        "rerankScore": 0.56640625,
+        "relevance": null
+      },
+      {
+        "title": "Planet of the Apes",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 3,
+        "rerankScore": 0.52734375,
+        "relevance": null
+      },
+      {
+        "title": "Planet of the Apes",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 4,
+        "rerankScore": 0.52734375,
+        "relevance": null
+      },
+      {
+        "title": "When Worlds Collide",
+        "year": 1951,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 5,
+        "rerankScore": 0.51171875,
+        "relevance": null
+      },
+      {
+        "title": "Space Milkshake",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 6,
+        "rerankScore": 0.474609375,
+        "relevance": null
+      },
+      {
+        "title": "Lost in Space",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 7,
+        "rerankScore": 0.474609375,
+        "relevance": null
+      },
+      {
+        "title": "Red Planet",
+        "year": 2000,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 8,
+        "rerankScore": 0.4375,
+        "relevance": null
+      },
+      {
+        "title": "Marooned",
+        "year": 1969,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.40234375,
+        "relevance": null
+      },
+      {
+        "title": "Space Odyssey: Voyage to the Planets",
+        "year": 2004,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 10,
+        "rerankScore": 0.369140625,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "crime family running an organized crime empire",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "Mobsters",
+        "year": 1991,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.72265625,
+        "relevance": null
+      },
+      {
+        "title": "Romanzo Criminale",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 2,
+        "rerankScore": 0.67578125,
+        "relevance": null
+      },
+      {
+        "title": "The Funeral",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 3,
+        "rerankScore": 0.6328125,
+        "relevance": null
+      },
+      {
+        "title": "King of Triads",
+        "year": 2010,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 4,
+        "rerankScore": 0.609375,
+        "relevance": null
+      },
+      {
+        "title": "At Close Range",
+        "year": 1986,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 5,
+        "rerankScore": 0.5859375,
+        "relevance": null
+      },
+      {
+        "title": "The Godfather",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 6,
+        "rerankScore": 0.57421875,
+        "relevance": null
+      },
+      {
+        "title": "BMF: The Rise and Fall of a Hip-Hop Drug Empire",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.5703125,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 8,
+        "rerankScore": 0.55078125,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 9,
+        "rerankScore": 0.55078125,
+        "relevance": null
+      },
+      {
+        "title": "A Most Violent Year",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.5234375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "dinosaurs brought back to life in a theme park",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "Jurassic Park",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.6875,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic World",
+        "year": 2015,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 2,
+        "rerankScore": 0.59765625,
+        "relevance": null
+      },
+      {
+        "title": "The Lost World: Jurassic Park",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 3,
+        "rerankScore": 0.578125,
+        "relevance": null
+      },
+      {
+        "title": "Dinotasia",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 4,
+        "rerankScore": 0.470703125,
+        "relevance": null
+      },
+      {
+        "title": "T-Rex: Back to the Cretaceous",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 5,
+        "rerankScore": 0.431640625,
+        "relevance": null
+      },
+      {
+        "title": "Urmel aus dem Eis",
+        "year": 2006,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 6,
+        "rerankScore": 0.419921875,
+        "relevance": null
+      },
+      {
+        "title": "Walking with Dinosaurs 3D",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 7,
+        "rerankScore": 0.41015625,
+        "relevance": null
+      },
+      {
+        "title": "Land of the Lost",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 8,
+        "rerankScore": 0.41015625,
+        "relevance": null
+      },
+      {
+        "title": "The Land Before Time VIII: The Big Freeze",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 9,
+        "rerankScore": 0.384765625,
+        "relevance": null
+      },
+      {
+        "title": "The Land Before Time II: The Great Valley Adventure",
+        "year": 1994,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 10,
+        "rerankScore": 0.34375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "superhero fighting a criminal mastermind in gotham",
+    "queryType": "semantic",
+    "candidates": [
+      {
+        "title": "The Dark Knight",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.75390625,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Under the Red Hood",
+        "year": 2010,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 2,
+        "rerankScore": 0.61328125,
+        "relevance": null
+      },
+      {
+        "title": "Batman",
+        "year": 1989,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 3,
+        "rerankScore": 0.58203125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: The Dark Knight Returns, Part 2",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 4,
+        "rerankScore": 0.51953125,
+        "relevance": null
+      },
+      {
+        "title": "Batman Returns",
+        "year": 1992,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 5,
+        "rerankScore": 0.5078125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Year One",
+        "year": 2011,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 6,
+        "rerankScore": 0.5078125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Mask of the Phantasm",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 7,
+        "rerankScore": 0.49609375,
+        "relevance": null
+      },
+      {
+        "title": "Defendor",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 8,
+        "rerankScore": 0.44921875,
+        "relevance": null
+      },
+      {
+        "title": "The Flying Man",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 9,
+        "rerankScore": 0.435546875,
+        "relevance": null
+      },
+      {
+        "title": "Mystery Men",
+        "year": 1999,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.419921875,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "90s comedy series about friends in new york",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "Friends",
+        "year": 1994,
+        "type": "series",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.859375,
+        "relevance": null
+      },
+      {
+        "title": "All Over Me",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 2,
+        "rerankScore": 0.58203125,
+        "relevance": null
+      },
+      {
+        "title": "X/Y",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 3,
+        "rerankScore": 0.578125,
+        "relevance": null
+      },
+      {
+        "title": "Bridge and Tunnel",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 4,
+        "rerankScore": 0.5390625,
+        "relevance": null
+      },
+      {
+        "title": "Happythankyoumoreplease",
+        "year": 2010,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 5,
+        "rerankScore": 0.498046875,
+        "relevance": null
+      },
+      {
+        "title": "Dinner with Friends",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 6,
+        "rerankScore": 0.427734375,
+        "relevance": null
+      },
+      {
+        "title": "The Broken Hearts Club: A Romantic Comedy",
+        "year": 2000,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.396484375,
+        "relevance": null
+      },
+      {
+        "title": "Punchline",
+        "year": 1988,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 8,
+        "rerankScore": 0.39453125,
+        "relevance": null
+      },
+      {
+        "title": "Apartment Troubles",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.369140625,
+        "relevance": null
+      },
+      {
+        "title": "Went to Coney Island on a Mission from God... Be Back by Five",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 10,
+        "rerankScore": 0.349609375,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "titanic romantic drama ship",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "Titanic",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.80078125,
+        "relevance": null
+      },
+      {
+        "title": "Titanic",
+        "year": 1996,
+        "type": "series",
+        "fusionPosition": 1,
+        "rerankPosition": 2,
+        "rerankScore": 0.79296875,
+        "relevance": null
+      },
+      {
+        "title": "The Chambermaid on the Titanic",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 3,
+        "rerankScore": 0.6875,
+        "relevance": null
+      },
+      {
+        "title": "Ship of Fools",
+        "year": 1965,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 4,
+        "rerankScore": 0.57421875,
+        "relevance": null
+      },
+      {
+        "title": "Raise the Titanic",
+        "year": 1980,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 5,
+        "rerankScore": 0.56640625,
+        "relevance": null
+      },
+      {
+        "title": "Shall We Dance",
+        "year": 1937,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 6,
+        "rerankScore": 0.55078125,
+        "relevance": null
+      },
+      {
+        "title": "Voyager",
+        "year": 1991,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.486328125,
+        "relevance": null
+      },
+      {
+        "title": "Titanica",
+        "year": 1995,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 8,
+        "rerankScore": 0.474609375,
+        "relevance": null
+      },
+      {
+        "title": "And the Ship Sails On",
+        "year": 1983,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 9,
+        "rerankScore": 0.4140625,
+        "relevance": null
+      },
+      {
+        "title": "The Big Broadcast of 1938",
+        "year": 1938,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 10,
+        "rerankScore": 0.4140625,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "interstellar space wormhole humanity",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "Interstellar",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.53125,
+        "relevance": null
+      },
+      {
+        "title": "Planet of the Apes",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 2,
+        "rerankScore": 0.451171875,
+        "relevance": null
+      },
+      {
+        "title": "Planet of the Apes",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 3,
+        "rerankScore": 0.451171875,
+        "relevance": null
+      },
+      {
+        "title": "Farscape: The Peacekeeper Wars",
+        "year": 2004,
+        "type": "series",
+        "fusionPosition": 7,
+        "rerankPosition": 4,
+        "rerankScore": 0.439453125,
+        "relevance": null
+      },
+      {
+        "title": "Ambition",
+        "year": 2014,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 5,
+        "rerankScore": 0.3125,
+        "relevance": null
+      },
+      {
+        "title": "Space Milkshake",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 6,
+        "rerankScore": 0.306640625,
+        "relevance": null
+      },
+      {
+        "title": "Lost in Space",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 7,
+        "rerankScore": 0.3046875,
+        "relevance": null
+      },
+      {
+        "title": "Space Tourists",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 8,
+        "rerankScore": 0.294921875,
+        "relevance": null
+      },
+      {
+        "title": "Obitaemyy ostrov",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 9,
+        "rerankScore": 0.283203125,
+        "relevance": null
+      },
+      {
+        "title": "Space Odyssey: Voyage to the Planets",
+        "year": 2004,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 10,
+        "rerankScore": 0.2421875,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "godfather mafia crime family",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "The Godfather",
+        "year": 1972,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.77734375,
+        "relevance": null
+      },
+      {
+        "title": "The Godfather: Part II",
+        "year": 1974,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 2,
+        "rerankScore": 0.73828125,
+        "relevance": null
+      },
+      {
+        "title": "The Godfather: Part III",
+        "year": 1990,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 3,
+        "rerankScore": 0.7109375,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 4,
+        "rerankScore": 0.62890625,
+        "relevance": null
+      },
+      {
+        "title": "Gotti",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 5,
+        "rerankScore": 0.62890625,
+        "relevance": null
+      },
+      {
+        "title": "Mobsters",
+        "year": 1991,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 6,
+        "rerankScore": 0.56640625,
+        "relevance": null
+      },
+      {
+        "title": "The Funeral",
+        "year": 1996,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 7,
+        "rerankScore": 0.546875,
+        "relevance": null
+      },
+      {
+        "title": "Bella Mafia",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 8,
+        "rerankScore": 0.51171875,
+        "relevance": null
+      },
+      {
+        "title": "Jane Austen's Mafia!",
+        "year": 1998,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 9,
+        "rerankScore": 0.4453125,
+        "relevance": null
+      },
+      {
+        "title": "Lucky Luciano",
+        "year": 1973,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.421875,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "jurassic park dinosaurs science fiction",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "Jurassic Park",
+        "year": 1993,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 1,
+        "rerankScore": 0.7421875,
+        "relevance": null
+      },
+      {
+        "title": "The Lost World: Jurassic Park",
+        "year": 1997,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 2,
+        "rerankScore": 0.64453125,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic World",
+        "year": 2015,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 3,
+        "rerankScore": 0.62109375,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic Park III",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 4,
+        "rerankScore": 0.490234375,
+        "relevance": null
+      },
+      {
+        "title": "Jurassic Park III",
+        "year": 2001,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 5,
+        "rerankScore": 0.490234375,
+        "relevance": null
+      },
+      {
+        "title": "Planet of Dinosaurs",
+        "year": 1977,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 6,
+        "rerankScore": 0.462890625,
+        "relevance": null
+      },
+      {
+        "title": "Land of the Lost",
+        "year": 2009,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 7,
+        "rerankScore": 0.451171875,
+        "relevance": null
+      },
+      {
+        "title": "Dinotasia",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 8,
+        "rerankScore": 0.341796875,
+        "relevance": null
+      },
+      {
+        "title": "Walking with Dinosaurs 3D",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 9,
+        "rerankScore": 0.326171875,
+        "relevance": null
+      },
+      {
+        "title": "Theodore Rex",
+        "year": 1995,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 10,
+        "rerankScore": 0.31640625,
+        "relevance": null
+      }
+    ]
+  },
+  {
+    "query": "batman joker gotham dark knight",
+    "queryType": "mixed",
+    "candidates": [
+      {
+        "title": "The Dark Knight",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 2,
+        "rerankPosition": 1,
+        "rerankScore": 0.73046875,
+        "relevance": null
+      },
+      {
+        "title": "Batman",
+        "year": 1989,
+        "type": "movie",
+        "fusionPosition": 3,
+        "rerankPosition": 2,
+        "rerankScore": 0.71484375,
+        "relevance": null
+      },
+      {
+        "title": "Batman: The Dark Knight Returns, Part 2",
+        "year": 2013,
+        "type": "movie",
+        "fusionPosition": 1,
+        "rerankPosition": 3,
+        "rerankScore": 0.6875,
+        "relevance": null
+      },
+      {
+        "title": "Batman: Gotham Knight",
+        "year": 2008,
+        "type": "movie",
+        "fusionPosition": 7,
+        "rerankPosition": 4,
+        "rerankScore": 0.58203125,
+        "relevance": null
+      },
+      {
+        "title": "Batman: The Dark Knight Returns, Part 1",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 6,
+        "rerankPosition": 5,
+        "rerankScore": 0.51953125,
+        "relevance": null
+      },
+      {
+        "title": "The Dark Knight Rises",
+        "year": 2012,
+        "type": "movie",
+        "fusionPosition": 9,
+        "rerankPosition": 6,
+        "rerankScore": 0.5078125,
+        "relevance": null
+      },
+      {
+        "title": "Batman Beyond: Return of the Joker",
+        "year": 2000,
+        "type": "movie",
+        "fusionPosition": 4,
+        "rerankPosition": 7,
+        "rerankScore": 0.4765625,
+        "relevance": null
+      },
+      {
+        "title": "Batman Forever",
+        "year": 1995,
+        "type": "movie",
+        "fusionPosition": 5,
+        "rerankPosition": 8,
+        "rerankScore": 0.4375,
+        "relevance": null
+      },
+      {
+        "title": "Batman Returns",
+        "year": 1992,
+        "type": "movie",
+        "fusionPosition": 8,
+        "rerankPosition": 9,
+        "rerankScore": 0.41015625,
+        "relevance": null
+      },
+      {
+        "title": "Batman Begins",
+        "year": 2005,
+        "type": "movie",
+        "fusionPosition": 10,
+        "rerankPosition": 10,
+        "rerankScore": 0.369140625,
+        "relevance": null
+      }
+    ]
+  }
+]

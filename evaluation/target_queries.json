@@ -1,0 +1,94 @@
+[
+    {
+      "query": "friends",
+      "queryType": "title",
+      "target": { "title": "Friends", "year": 1994, "type": "series" }
+    },
+    {
+      "query": "titanic",
+      "queryType": "title",
+      "target": { "title": "Titanic", "year": 1997, "type": "movie" }
+    },
+    {
+      "query": "interstellar",
+      "queryType": "title",
+      "target": { "title": "Interstellar", "year": 2014, "type": "movie" }
+    },
+    {
+      "query": "the godfather",
+      "queryType": "title",
+      "target": { "title": "The Godfather", "year": 1972, "type": "movie" }
+    },
+    {
+      "query": "jurassic park",
+      "queryType": "title",
+      "target": { "title": "Jurassic Park", "year": 1993, "type": "movie" }
+    },
+    {
+      "query": "the dark knight",
+      "queryType": "title",
+      "target": { "title": "The Dark Knight", "year": 2008, "type": "movie" }
+    },
+  
+    {
+      "query": "six friends living in new york",
+      "queryType": "semantic",
+      "target": { "title": "Friends", "year": 1994, "type": "series" }
+    },
+    {
+      "query": "love story on a ship that sinks",
+      "queryType": "semantic",
+      "target": { "title": "Titanic", "year": 1997, "type": "movie" }
+    },
+    {
+      "query": "astronauts travel through a wormhole to save humanity",
+      "queryType": "semantic",
+      "target": { "title": "Interstellar", "year": 2014, "type": "movie" }
+    },
+    {
+      "query": "crime family running an organized crime empire",
+      "queryType": "semantic",
+      "target": { "title": "The Godfather", "year": 1972, "type": "movie" }
+    },
+    {
+      "query": "dinosaurs brought back to life in a theme park",
+      "queryType": "semantic",
+      "target": { "title": "Jurassic Park", "year": 1993, "type": "movie" }
+    },
+    {
+      "query": "superhero fighting a criminal mastermind in gotham",
+      "queryType": "semantic",
+      "target": { "title": "The Dark Knight", "year": 2008, "type": "movie" }
+    },
+  
+    {
+      "query": "90s comedy series about friends in new york",
+      "queryType": "mixed",
+      "target": { "title": "Friends", "year": 1994, "type": "series" }
+    },
+    {
+      "query": "titanic romantic drama ship",
+      "queryType": "mixed",
+      "target": { "title": "Titanic", "year": 1997, "type": "movie" }
+    },
+    {
+      "query": "interstellar space wormhole humanity",
+      "queryType": "mixed",
+      "target": { "title": "Interstellar", "year": 2014, "type": "movie" }
+    },
+    {
+      "query": "godfather mafia crime family",
+      "queryType": "mixed",
+      "target": { "title": "The Godfather", "year": 1972, "type": "movie" }
+    },
+    {
+      "query": "jurassic park dinosaurs science fiction",
+      "queryType": "mixed",
+      "target": { "title": "Jurassic Park", "year": 1993, "type": "movie" }
+    },
+    {
+      "query": "batman joker gotham dark knight",
+      "queryType": "mixed",
+      "target": { "title": "The Dark Knight", "year": 2008, "type": "movie" }
+    }
+  ]

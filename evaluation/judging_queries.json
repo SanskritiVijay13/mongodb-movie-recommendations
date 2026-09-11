@@ -1,0 +1,76 @@
+[
+    {
+      "query": "friends",
+      "queryType": "title"
+    },
+    {
+      "query": "titanic",
+      "queryType": "title"
+    },
+    {
+      "query": "interstellar",
+      "queryType": "title"
+    },
+    {
+      "query": "the godfather",
+      "queryType": "title"
+    },
+    {
+      "query": "jurassic park",
+      "queryType": "title"
+    },
+    {
+      "query": "the dark knight",
+      "queryType": "title"
+    },
+  
+    {
+      "query": "six friends living in new york",
+      "queryType": "semantic"
+    },
+    {
+      "query": "love story on a ship that sinks",
+      "queryType": "semantic"
+    },
+    {
+      "query": "astronauts travel through a wormhole to save humanity",
+      "queryType": "semantic"
+    },
+    {
+      "query": "crime family running an organized crime empire",
+      "queryType": "semantic"
+    },
+    {
+      "query": "dinosaurs brought back to life in a theme park",
+      "queryType": "semantic"
+    },
+    {
+      "query": "superhero fighting a criminal mastermind in gotham",
+      "queryType": "semantic"
+    },
+  
+    {
+      "query": "90s comedy series about friends in new york",
+      "queryType": "mixed"
+    },
+    {
+      "query": "titanic romantic drama ship",
+      "queryType": "mixed"
+    },
+    {
+      "query": "interstellar space wormhole humanity",
+      "queryType": "mixed"
+    },
+    {
+      "query": "godfather mafia crime family",
+      "queryType": "mixed"
+    },
+    {
+      "query": "jurassic park dinosaurs science fiction",
+      "queryType": "mixed"
+    },
+    {
+      "query": "batman joker gotham dark knight",
+      "queryType": "mixed"
+    }
+  ]

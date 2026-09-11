@@ -1,0 +1,26 @@
+[
+    {
+      "query": "friends",
+      "queryType": "title",
+      "relevance": {
+        "Friends": 3
+      }
+    },
+    {
+      "query": "six friends living in new york",
+      "queryType": "semantic",
+      "relevance": {
+        "Friends": 3,
+        "St. Elmo's Fire": 1
+      }
+    },
+    {
+      "query": "group of friends navigating relationships and careers",
+      "queryType": "semantic",
+      "relevance": {
+        "Friends": 3,
+        "St. Elmo's Fire": 2,
+        "The Broken Hearts Club: A Romantic Comedy": 1
+      }
+    }
+  ]

@@ -18,7 +18,10 @@ let config = {
   devIP: '127.0.0.1',
   productionPort: 443, // Ignored in localDev mode
   devPort: 3000,
-  appName: 'devrel-tutorial-node-vectorsearch-recommendation'
+  appName: 'devrel-tutorial-node-vectorsearch-recommendation',
+  mongoDBURI: 'mongodb+srv://test:test@cluster0.updti.mongodb.net/',
+  secret: 'secret123',
+  voyageAPIKey: 'al-7cLzRCqiTcDkAuv7sT8fXykJaxSq9Zw0yu2jUVKGFsH'
 }
 
 export default config;
