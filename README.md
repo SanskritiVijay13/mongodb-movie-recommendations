@@ -30,7 +30,7 @@ The application provides these endpoints:
 ```
 
 - `POST /because-you-watched`. Pass `secret` as a query parameter and `movieId` in the JSON body. Returns similar movies using Automated Embedding and Voyage AI reranking.
-- `GET /recommendation`. The existing frontend Recommendations tab calls this legacy endpoint with `customerId` and `secret`. It still requires stored `fullplot_embedding` vectors and a manual vector index. Both recommendation endpoints use the same `moviesVectorIndex` setting, so the Automated Embedding setup below supports `POST /because-you-watched` only for recommendations.
+- `GET /recommendation`. The frontend Recommendations tab calls this endpoint with `customerId` and `secret`. It uses the customer's favourite movie plot as an AutoEmbed query and returns one recommendation.
 - `POST find-by-plot`. Provide query parameter for `secret` (must match the value set in the backend). Body contains the plot description:
 
 ```json
@@ -50,7 +50,7 @@ The application works from the data in the [`movies` collection of the `sample_m
 
 ### Create the Automated Embedding index
 
-`POST /find-by-plot` and `POST /because-you-watched` send plain text to MongoDB Vector Search. Atlas uses `voyage-4-lite` to embed existing and updated `fullplot` values and incoming queries. [MongoDB Automated Embedding documentation](https://www.mongodb.com/docs/vector-search/crud-embeddings/automated-embedding/)
+`POST /find-by-plot`, `POST /because-you-watched`, and `GET /recommendation` send plain text to MongoDB Vector Search. Atlas uses `voyage-4-lite` to embed existing and updated `fullplot` values and incoming queries. [MongoDB Automated Embedding documentation](https://www.mongodb.com/docs/vector-search/crud-embeddings/automated-embedding/)
 
 From the repository root, run `load("Atlas/vectorIndex.js")` in `mongosh` to create the index. The name must match `moviesVectorIndex` in the backend config. If you already have a manual vector index with that name, choose a different name in both the script and config. The `_id` filter field is required by `POST /because-you-watched`. [Index definition](Atlas/vectorIndex.js) · [Backend config](src/config.js)
 

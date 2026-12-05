@@ -10,7 +10,7 @@ let config = {
   moviesVectorIndex: 'movie-recommendation',
   recommendationTimeoutDays: 1, // Time in days to cache recommendations based
                                 // previous vector search to find most similar movie
-  recommendationThreshold: 0.8, // Minimum similarity score for recommendations,
+  recommendationThreshold: 0.75, // Minimum similarity score for recommendations,
                                 // any lower score will be ignored. Avoids poor recommendations.
   cacheSimilarMovies: true, // Whether to cache most similar movie in movie document, reduces 
                             // vector search costs at the expense of storage and potential staleness

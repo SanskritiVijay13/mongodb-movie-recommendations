@@ -49,7 +49,7 @@ Auth: query param `secret` must match `SECRET` / `config.secret`.
 
 1. From customer `viewedMovies`, pick favourite (rating + 0.5 if completed).
 2. Optional cache: movie `mostSimilar` if fresh (`cacheSimilarMovies`, `recommendationTimeoutDays`).
-3. Else `$vectorSearch` on stored `fullplot_embedding` with favourite’s vector; filter + `recommendationThreshold`.
+3. Else `$vectorSearch` on `fullplot` with the favourite’s plot as `query.text`; filter + `recommendationThreshold`. Cached rankings must match the AutoEmbed model.
 4. Voyage `rerank-2` on plots; may write `mostSimilar` back onto the favourite movie.
 5. Response: `{ favourite, recommendation }` (single title). Exclude already-viewed when selecting from cache/rerank list.
 

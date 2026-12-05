@@ -8,11 +8,9 @@ Concise record of choices visible in the codebase. Not a full ADR set — add a 
 **Why:** Avoid per-request connection overhead.  
 **Where:** `src/helpers/db.js`, `src/helpers/voyageai.js`, warmed in `src/index.js`.
 
-## TD-2 — Two embedding strategies
+## TD-2 — Atlas Automated Embedding
 
-**Decision:** Keep stored `fullplot_embedding` (Atlas trigger + `voyage-3-large`) for customer recommendations, and AutoEmbed on `fullplot` (comments reference `voyage-4-lite`) for hybrid search / because-you-watched.  
-**Why:** Trigger-backed vectors support `queryVector` reuse and `mostSimilar` caching; AutoEmbed simplifies query-time plot search without client-side embed calls.  
-**Implication:** Index and model changes for one path do not automatically apply to the other. See `Atlas/plotChangeTrigger.js`, `getRecommendation.js`, `searchMovies.js`.
+Movie search and both recommendation endpoints use the Atlas AutoEmbed index on `fullplot` with `voyage-4-lite`. They send plot text to Atlas so the application can search without managing stored vectors. The customer recommendation cutoff starts at `0.75`. The old `0.8` cutoff rejected all ten live AutoEmbed candidates for the After Earth smoke-test seed, which scored about `0.756–0.783`. The customer recommendation cache tags new rankings with the embedding model so the endpoint can refresh older entries on demand. [Index definition](../Atlas/vectorIndex.js)
 
 ## TD-3 — Hybrid fusion then Voyage rerank
 

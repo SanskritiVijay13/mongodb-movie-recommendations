@@ -2,11 +2,12 @@ import getVoyageClient from '../helpers/voyageai.js';
 import { getDB } from '../helpers/db.js';
 import config from '../config.js';
 
+const embeddingModel = 'voyage-4-lite';
+
 async function getRecommendation(req, res) {
   const secret = req.query.secret;
   const customerId = req.query.customerId;
   if (!secret || config.secret !== secret) {
-    console.error(`Forbidden: incorrect or missing secret: received '${secret}'`);
     return res.status(403).json({ message: 'Forbidden. Must include correct secret.' });
   } else {
     if (customerId) {
@@ -57,8 +58,7 @@ async function getRecommendation(req, res) {
                   _id: 1,
                   title: 1,
                   mostSimilar: 1,
-                  fullplot: 1,
-                  fullplot_embedding: 1 } }
+                  fullplot: 1 } }
               ]
             }
           },
@@ -86,48 +86,40 @@ async function getRecommendation(req, res) {
           return res.status(404).json({ message: `No viewed movies for customer ${customerId}` });
         }
 
-        if (!favouriteMovie || !favouriteMovie.fullplot_embedding) {
-          console.error(`No favourite movie with embedding found for customer ID ${customerId}.`);
-          return res.status(404).json({ message: 'No favourite movie with embedding found' });
+        if (typeof favouriteMovie?.fullplot !== 'string' || !favouriteMovie.fullplot.trim()) {
+          return res.status(404).json({ message: 'No favourite movie with a plot found' });
         }
 
         const moviesCollection = db.collection(config.moviesCollection);
+        const viewedIds = new Set(viewedMovieIds.map(String));
 
         // If we've already cached the most similar movie in the last X days,
         // then use that. This can reduce costs by reducing how often we need to do
         // a vector search.
-        if (config.cacheSimilarMovies && favouriteMovie?.mostSimilar?.ids?.length > 0 && 
+        if (config.cacheSimilarMovies && favouriteMovie.mostSimilar?.embeddingModel === embeddingModel &&
+          favouriteMovie.mostSimilar.ids?.length > 0 &&
           favouriteMovie?.mostSimilar?.lastUpdated > 
             Date.now() - config.recommendationTimeoutDays * 24 * 60 * 60 * 1000
         ) {
           console.log('Using cached most similar movie for recommendation.');
           // Fetch the first cached most similar movie that the customer hasn't already viewed
           const mostSimilarUnviewedMovieId = favouriteMovie.mostSimilar.ids.find(
-            id => !viewedMovieIds.includes(id)
+            id => !viewedIds.has(String(id))
           );
-          if (!mostSimilarUnviewedMovieId) {
-            console.log('All cached similar movies have already been viewed by the customer.');
-            return res.status(404).json({ message: 'No recommendation found' });
-          }
-
-          const recommendedMovie = await moviesCollection.findOne(
-            { _id: mostSimilarUnviewedMovieId },
-            // Exclude embedding from returned document to reduce response size
-            // (and it provides no value to the caller)
-            { projection: { fullplot_embedding: 0 } });
-          if (recommendedMovie) {
-            console.log(`Returning cached most similar movie "${recommendedMovie.title}" as recommendation.`);
-            return res.status(200).json({ 
-              favourite: { ...favouriteMovie, 
-                // Hide embedding in response, as it is large, and provides no value to the caller
-                fullplot_embedding: undefined },  
-              recommendation: recommendedMovie 
-            });
-          } else {
-            console.log('Cached most similar movie not found in database, proceeding to vector search.');
+          if (mostSimilarUnviewedMovieId) {
+            const recommendedMovie = await moviesCollection.findOne(
+              { _id: mostSimilarUnviewedMovieId },
+              { projection: { fullplot_embedding: 0 } }
+            );
+            if (recommendedMovie) {
+              return res.status(200).json({
+                favourite: favouriteMovie,
+                recommendation: recommendedMovie
+              });
+            }
           }
         }
-        
+
         const filter = config.cacheSimilarMovies ? {
           // If the results are going to be used by other customers for this
           // favourite movie, then we just need to exclude the favourite movie
@@ -148,8 +140,8 @@ async function getRecommendation(req, res) {
               index: config.moviesVectorIndex,
               limit: 10,
               numCandidates: 100,
-              path: 'fullplot_embedding',
-              queryVector: favouriteMovie.fullplot_embedding
+              path: 'fullplot',
+              query: { text: favouriteMovie.fullplot }
             }
           },
           {
@@ -164,9 +156,7 @@ async function getRecommendation(req, res) {
           }
         ]
 
-        let searchResults = await moviesCollection.aggregate(vectorSearchPipeline).toArray();
-        // Remove favourite movie from results if present
-        // searchResults = searchResults.filter(movie => movie._id.toString() !== favouriteMovie._id.toString());
+        const searchResults = await moviesCollection.aggregate(vectorSearchPipeline).toArray();
 
         if (searchResults.length === 0) {
           console.log('No suitable recommendation found based on favourite movie.');
@@ -185,62 +175,28 @@ async function getRecommendation(req, res) {
           documents: searchResults.map(doc => doc.fullplot)
         });
 
-        // rerankResponse ===
-        // {
-        //   object: 'list',
-        //   data: [
-        //     { relevanceScore: 0.5546875, index: 1 },
-        //     { relevanceScore: 0.5078125, index: 3 },
-        //     { relevanceScore: 0.453125, index: 0 },
-        //     { relevanceScore: 0.453125, index: 2 },
-        //     { relevanceScore: 0.3828125, index: 4 }
-        //   ],
-        //   model: 'rerank-2',
-        //   usage: { totalTokens: 942 }
-        // }
-
-        console.log('Rerank results:', rerankResponse);
-
         const topRecommendations = rerankResponse.data.map(item => searchResults[item.index]);
-        let topRecommendation = null;
-        if (config.cacheSimilarMovies) {
-          const similarMovieIds = topRecommendations.map(rec => rec._id);
-          console.log('Top recommendation IDs to cache:', similarMovieIds);
-          console.log('Caching most similar movie as per configuration.');
-          topRecommendation = searchResults[rerankResponse.data[0].index];
+        if (config.cacheSimilarMovies && topRecommendations.length > 0) {
           await moviesCollection.updateOne(
             { _id: favouriteMovie._id },
-            { $set: { 
-              mostSimilar: { 
-                ids: similarMovieIds, 
-                lastUpdated: new Date() 
-              } 
-            } }
-          );
-          console.log(`Updated favourite movie mostSimilar field in database for "${favouriteMovie.title}".`);
-
-          // set topRecommendation to the firest element in the reranked list that
-          // the customer hasn't already viewed
-          for (const rec of topRecommendations) {
-            if (!viewedMovieIds.includes(rec._id)) {
-              topRecommendation = rec;
-              break;
+            {
+              $set: {
+                mostSimilar: {
+                  ids: topRecommendations.map(movie => movie._id),
+                  lastUpdated: new Date(),
+                  embeddingModel
+                }
+              }
             }
-          }
-          if (!topRecommendation) {
-            console.log('All top recommendations have already been viewed by the customer.');
-            return res.status(404).json({ message: 'No recommendation found' });
-          }
-        } else {
-          topRecommendation = searchResults[rerankResponse.data[0].index];
+          );
         }
 
-        console.log('Top recommendation after reranking:', topRecommendation);
+        const recommendation = topRecommendations.find(movie => !viewedIds.has(String(movie._id)));
+        if (!recommendation) {
+          return res.status(404).json({ message: 'No recommendation found' });
+        }
 
-        res.status(200).json({ 
-          favourite: { ...favouriteMovie, fullplot_embedding: undefined },
-          recommendation: topRecommendation 
-        });
+        return res.status(200).json({ favourite: favouriteMovie, recommendation });
       } catch (error) {
         console.error('Error fetching recommendation:', error);
         res.status(500).json({ message: 'Internal Server Error', error: error.message });

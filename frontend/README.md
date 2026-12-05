@@ -1,12 +1,13 @@
-# Movie Recommendations Frontend
+# MFLIX Frontend
 
-A React single-page application for searching movies and getting personalized recommendations using MongoDB and VoyageAI.
+Netflix-inspired React SPA for discovering movies with MongoDB Atlas Vector Search and Voyage AI.
 
 ## Features
 
-- **Search Movies by Plot**: Enter a plot description and find matching movies using AI-powered vector search
-- **Get Personalized Recommendations**: Receive movie recommendations based on your viewing history
-- **Record Viewings**: Track which movies you've watched, whether you completed them, and your rating
+- **Home rows**: Because you watched + We think you'll love these
+- **Nav search**: Hybrid plot/title search with Voyage reranking
+- **Movie details + record viewing**: Ratings and completion
+- **Developer Mode**: Shows real ranking/model/latency fields from API responses (nothing fabricated)
 
 ## Prerequisites
 

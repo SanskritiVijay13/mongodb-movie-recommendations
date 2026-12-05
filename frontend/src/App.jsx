@@ -1,7 +1,8 @@
-import { useState } from 'react';
-import MovieSearch from './components/MovieSearch';
-import Recommendation from './components/Recommendation';
-import BecauseYouWatched from './components/BecauseYouWatched';
+import { useCallback, useEffect, useState } from 'react';
+import Navbar from './components/Navbar';
+import HomePage from './components/HomePage';
+import SearchPage from './components/SearchPage';
+import MovieDetailsModal from './components/MovieDetailsModal';
 import ViewingRecorder from './components/ViewingRecorder';
 import './App.css';
 
@@ -9,83 +10,106 @@ const API_SECRET = import.meta.env.VITE_SECRET || 'secret123';
 
 function App() {
   const [customerId, setCustomerId] = useState('customer1');
-  const [selectedMovie, setSelectedMovie] = useState(null);
-  const [activeTab, setActiveTab] = useState('search');
+  const [developerMode, setDeveloperMode] = useState(() => {
+    try {
+      return localStorage.getItem('mflix-developer-mode') === '1';
+    } catch {
+      return false;
+    }
+  });
+  const [view, setView] = useState('home');
+  const [searchInput, setSearchInput] = useState('');
+  const [activeQuery, setActiveQuery] = useState('');
+  const [detailsMovie, setDetailsMovie] = useState(null);
+  const [recordingMovie, setRecordingMovie] = useState(null);
+  const [homeRefreshKey, setHomeRefreshKey] = useState(0);
 
-  const handleMovieSelect = (movie) => {
-    setSelectedMovie(movie);
-  };
+  useEffect(() => {
+    try {
+      localStorage.setItem('mflix-developer-mode', developerMode ? '1' : '0');
+    } catch {
+      /* ignore */
+    }
+  }, [developerMode]);
 
-  const handleViewingRecorded = () => {
-    setSelectedMovie(null);
-    // Optionally show a success message
-  };
+  const handleSearchSubmit = useCallback(() => {
+    const q = searchInput.trim();
+    if (!q) return;
+    setActiveQuery(q);
+    setView('search');
+  }, [searchInput]);
+
+  const handleGoHome = useCallback(() => {
+    setView('home');
+    setActiveQuery('');
+  }, []);
+
+  const handleOpenMovie = useCallback((movie) => {
+    setDetailsMovie(movie);
+  }, []);
+
+  const handleRecordFromDetails = useCallback((movie) => {
+    setDetailsMovie(null);
+    setRecordingMovie(movie);
+  }, []);
+
+  const handleViewingRecorded = useCallback(() => {
+    setRecordingMovie(null);
+    setHomeRefreshKey((k) => k + 1);
+  }, []);
 
   return (
-    <div className="app">
-      <header className="app-header">
-        <h1>🎬 Movie Recommendations</h1>
-        <div className="customer-selector">
-          <label>
-            Customer ID:
-            <input
-              type="text"
-              value={customerId}
-              onChange={(e) => setCustomerId(e.target.value)}
-              placeholder="Enter customer ID"
-            />
-          </label>
-        </div>
-      </header>
+    <div className={`mflix-app ${developerMode ? 'dev-on' : ''}`}>
+      <Navbar
+        customerId={customerId}
+        onCustomerIdChange={setCustomerId}
+        searchQuery={searchInput}
+        onSearchQueryChange={setSearchInput}
+        onSearchSubmit={handleSearchSubmit}
+        developerMode={developerMode}
+        onDeveloperModeChange={setDeveloperMode}
+        onGoHome={handleGoHome}
+        view={view}
+      />
 
-      <div className="tabs">
-        <button
-          className={activeTab === 'search' ? 'active' : ''}
-          onClick={() => setActiveTab('search')}
-        >
-          Search by Plot
-        </button>
-        <button
-          className={activeTab === 'recommendations' ? 'active' : ''}
-          onClick={() => setActiveTab('recommendations')}
-        >
-          Get Recommendation
-        </button>
-      </div>
-
-      <main className="app-main">
-        {activeTab === 'search' && (
-          <MovieSearch
-            apiSecret={API_SECRET}
-            onMovieSelect={handleMovieSelect}
-          />
-        )}
-
-        {activeTab === 'recommendations' && (
-          <>
-            <Recommendation
-              apiSecret={API_SECRET}
-              customerId={customerId}
-              onMovieSelect={handleMovieSelect}
-            />
-            <BecauseYouWatched
-              apiSecret={API_SECRET}
-              customerId={customerId}
-              onMovieSelect={handleMovieSelect}
-            />
-          </>
-        )}
-
-        {selectedMovie && (
-          <ViewingRecorder
+      <main className="mflix-main">
+        {view === 'home' && (
+          <HomePage
             apiSecret={API_SECRET}
             customerId={customerId}
-            movie={selectedMovie}
-            onClose={() => setSelectedMovie(null)}
-            onRecorded={handleViewingRecorded}
+            developerMode={developerMode}
+            onOpenMovie={handleOpenMovie}
+            refreshKey={homeRefreshKey}
+          />
+        )}
+        {view === 'search' && (
+          <SearchPage
+            apiSecret={API_SECRET}
+            query={activeQuery}
+            developerMode={developerMode}
+            onOpenMovie={handleOpenMovie}
           />
         )}
       </main>
+
+      {detailsMovie && (
+        <MovieDetailsModal
+          movie={detailsMovie}
+          developerMode={developerMode}
+          onClose={() => setDetailsMovie(null)}
+          onRecordViewing={handleRecordFromDetails}
+        />
+      )}
+
+      {recordingMovie && (
+        <ViewingRecorder
+          apiSecret={API_SECRET}
+          customerId={customerId}
+          movie={recordingMovie}
+          onClose={() => setRecordingMovie(null)}
+          onRecorded={handleViewingRecorded}
+        />
+      )}
     </div>
   );
 }
