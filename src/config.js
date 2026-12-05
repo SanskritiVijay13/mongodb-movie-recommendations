@@ -19,9 +19,11 @@ let config = {
   productionPort: 443, // Ignored in localDev mode
   devPort: 3000,
   appName: 'devrel-tutorial-node-vectorsearch-recommendation',
-  mongoDBURI: 'mongodb+srv://test:test@cluster0.updti.mongodb.net/',
-  secret: 'secret123',
-  voyageAPIKey: 'al-7cLzRCqiTcDkAuv7sT8fXykJaxSq9Zw0yu2jUVKGFsH'
+  // Filled at startup from MONGODB_URI, SECRET, VOYAGE_API_KEY (see src/index.js).
+  // Do not put real credentials here.
+  mongoDBURI: '',
+  secret: '',
+  voyageAPIKey: ''
 }
 
 export default config;

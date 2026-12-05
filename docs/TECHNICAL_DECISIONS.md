@@ -66,5 +66,5 @@ Concise record of choices visible in the codebase. Not a full ADR set — add a 
 
 - `autocomplete_title` index is required by code but not created in `Atlas/vectorIndex.js` / README.
 - Some `Atlas/` helpers reference DB name `movie_recommendations`; app config uses `sample_mflix`.
-- `config.js` ships placeholder defaults; runtime requires env overrides for URI, secret, and Voyage key.
+- Runtime requires env overrides for URI, secret, and Voyage key (`src/index.js`). `src/config.js` keeps those fields empty on purpose.
 - If Atlas adds `_id` (and optionally `type`) as filter fields on the AutoEmbed vector index, move BYW viewed exclusion into `$vectorSearch.filter` for better recall under large histories.
