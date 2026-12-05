@@ -46,9 +46,10 @@ const runVoyageRerank = traceable(
         getCurrentRunTree();
 
       if (runTree) {
-        runTree.metadata.usage_metadata = {
-          total_tokens:
-            rerankResponse.usage.totalTokens
+        runTree.metadata = {
+          usage_metadata: {
+            total_tokens: rerankResponse.usage.totalTokens
+          }
         };
       }
     }

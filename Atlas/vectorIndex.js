@@ -1,29 +1,16 @@
-use sample_mflix
-
-db.movies.createSearchIndex(
-  'movie-recommendation', // Name of the index
-  'vectorSearch',         // It's a vector search index
+db.getSiblingDB('sample_mflix').movies.createSearchIndex(
+  'movie-recommendation',
+  'vectorSearch',
   {
-    "fields": [
+    fields: [
       {
-        "type": "vector",
-        "path": "fullplot_embedding",  // Name of field containing the embedding
-        "numDimensions": 1024,  // Number of elements in the vector (dictated
-                                // by the embedding model used)
-        "similarity": "cosine", // Algorithm to use to determine closeness of
-                                // vectors
-        "quantization": "scalar"  // Reduce the size of the vector index by converting
-                                  // the floating point vector dimensions into
-                                  // integers
+        type: 'autoEmbed',
+        path: 'fullplot',
+        model: 'voyage-4-lite',
+        modality: 'text'
       },
-      {
-        "type": "filter",   // Enable pre-filtering on the _id field
-        "path": "_id"
-      },
-      {
-        "type": "filter",  // Enable pre-filtering on the type field
-        "path": "type"
-      }
+      { type: 'filter', path: 'type' },
+      { type: 'filter', path: '_id' }
     ]
   }
-)
+);

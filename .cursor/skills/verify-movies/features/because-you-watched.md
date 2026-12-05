@@ -40,4 +40,4 @@ Preconditions:
 - Recommended titles change with embeddings and Voyage rerank; assert structure (`Because you watched`, `Refresh`, cards or empty message), not a fixed film name.
 - After `Record Viewing` on a row item, choose `Refresh` before asserting that title left the row.
 - The tab label `Get Recommendation` also opens the personalized button section; wait for `Because you watched` specifically when proving this feature.
-- Customer-scoped viewed exclusion is applied after vector retrieval (eligibility). Do not expect ANN pre-filter behaviour when debugging leftover watched titles.
+- The AutoEmbed index must define `_id` as a filter field. Atlas excludes the seed and watched IDs before retrieval, and the endpoint checks those IDs again during eligibility.

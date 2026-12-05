@@ -1,0 +1,6326 @@
+[
+  {
+    "scenario": "movie-only",
+    "iteration": 0,
+    "warmup": true,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 520.5131669999998,
+      "postFilter": 2.8382919999999103,
+      "rerank": null,
+      "total": 1112.723959
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "movie-only",
+    "iteration": 1,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 417.02829199999974,
+      "postFilter": 0.8654999999998836,
+      "rerank": null,
+      "total": 813.549708
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "movie-only",
+    "iteration": 2,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 412.6275419999997,
+      "postFilter": 0.8914999999997235,
+      "rerank": null,
+      "total": 823.4628750000002
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "movie-only",
+    "iteration": 3,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 376.5819160000001,
+      "postFilter": 0.7120410000002266,
+      "rerank": null,
+      "total": 775.9973749999999
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "movie-only",
+    "iteration": 4,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 380.0212080000001,
+      "postFilter": 0.4204170000002705,
+      "rerank": null,
+      "total": 831.3835410000002
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "movie-only",
+    "iteration": 5,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 366.035167,
+      "postFilter": 0.9532920000001468,
+      "rerank": null,
+      "total": 779.7342089999993
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 0,
+    "warmup": true,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 384.243958,
+      "postFilter": 0.8459999999995489,
+      "rerank": null,
+      "total": 811.2739169999995
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 1,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 365.31012499999997,
+      "postFilter": 0.7764999999999418,
+      "rerank": null,
+      "total": 763.7297499999995
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 2,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 371.3634170000005,
+      "postFilter": 1.3510420000002341,
+      "rerank": null,
+      "total": 774.6868749999994
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 3,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 380.5090419999997,
+      "postFilter": 1.1190000000005966,
+      "rerank": null,
+      "total": 774.0501670000012
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 4,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 376.65529199999946,
+      "postFilter": 0.7197919999998703,
+      "rerank": null,
+      "total": 804.8464169999988
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "light",
+    "iteration": 5,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 369.757708000001,
+      "postFilter": 1.1456670000006852,
+      "rerank": null,
+      "total": 751.9243750000005
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "moderate",
+    "iteration": 0,
+    "warmup": true,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 371.97199999999975,
+      "postFilter": 0.8522080000002461,
+      "rerank": null,
+      "total": 819.4636250000003
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "moderate",
+    "iteration": 1,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 374.62787500000013,
+      "postFilter": 0.7392090000012104,
+      "rerank": null,
+      "total": 757.7068749999999
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "moderate",
+    "iteration": 2,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 386.25241599999936,
+      "postFilter": 0.8172500000000582,
+      "rerank": null,
+      "total": 795.9887909999998
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "moderate",
+    "iteration": 3,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 368.5198330000003,
+      "postFilter": 0.9659169999995356,
+      "rerank": null,
+      "total": 785.9505000000008
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  },
+  {
+    "scenario": "moderate",
+    "iteration": 4,
+    "warmup": false,
+    "status": "failed",
+    "error": {
+      "stage": "rerank:start",
+      "name": "TypeError"
+    },
+    "latencyMs": {
+      "vector": 365.8242500000015,
+      "postFilter": 0.7964580000007118,
+      "rerank": null,
+      "total": 792.7172499999997
+    },
+    "counts": {
+      "retrieved": 50,
+      "watchedExcluded": 0,
+      "otherExcluded": 1,
+      "eligible": 49,
+      "sentToVoyage": 30,
+      "returned": null
+    },
+    "starvation": {
+      "fewerThan30Eligible": false,
+      "fewerThan10Returned": null
+    },
+    "requests": {
+      "autoEmbedQueriesAttempted": 1,
+      "voyageCallsAttempted": 1
+    },
+    "usage": {
+      "embedding": null,
+      "rerank": null
+    },
+    "vectorResults": [
+      {
+        "id": "573a139af29313caabcef887",
+        "title": "Toy Story",
+        "vectorPosition": 1,
+        "vectorScore": 0.8811403512954712
+      },
+      {
+        "id": "573a13b2f29313caabd3ac0d",
+        "title": "Toy Story 3",
+        "vectorPosition": 2,
+        "vectorScore": 0.8250484466552734
+      },
+      {
+        "id": "573a139af29313caabcf0d8b",
+        "title": "Toy Story 2",
+        "vectorPosition": 3,
+        "vectorScore": 0.8232753872871399
+      },
+      {
+        "id": "573a1398f29313caabceb2c0",
+        "title": "Tin Toy",
+        "vectorPosition": 4,
+        "vectorScore": 0.7772887349128723
+      },
+      {
+        "id": "573a13ecf29313caabdd2280",
+        "title": "Toy Story That Time Forgot",
+        "vectorPosition": 5,
+        "vectorScore": 0.776963472366333
+      },
+      {
+        "id": "573a13ddf29313caabdb4773",
+        "title": "Toy Story of Terror",
+        "vectorPosition": 6,
+        "vectorScore": 0.7732005715370178
+      },
+      {
+        "id": "573a13c6f29313caabd7350c",
+        "title": "A Town Called Panic",
+        "vectorPosition": 7,
+        "vectorScore": 0.7719687223434448
+      },
+      {
+        "id": "573a13a4f29313caabd10947",
+        "title": "Pinocchio",
+        "vectorPosition": 8,
+        "vectorScore": 0.7633143663406372
+      },
+      {
+        "id": "573a13bff29313caabd5f948",
+        "title": "A Ted Named Gooby",
+        "vectorPosition": 9,
+        "vectorScore": 0.7598140239715576
+      },
+      {
+        "id": "573a1399f29313caabced607",
+        "title": "Toys",
+        "vectorPosition": 10,
+        "vectorScore": 0.7485474348068237
+      },
+      {
+        "id": "573a1396f29313caabce5511",
+        "title": "Dunderklumpen!",
+        "vectorPosition": 11,
+        "vectorScore": 0.7470120787620544
+      },
+      {
+        "id": "573a13c4f29313caabd6c717",
+        "title": "Toys in the Attic",
+        "vectorPosition": 12,
+        "vectorScore": 0.7446269989013672
+      },
+      {
+        "id": "573a13a6f29313caabd18593",
+        "title": "Air Bud: Seventh Inning Fetch",
+        "vectorPosition": 13,
+        "vectorScore": 0.7431279420852661
+      },
+      {
+        "id": "573a13ccf29313caabd821f7",
+        "title": "Kooky",
+        "vectorPosition": 14,
+        "vectorScore": 0.7427067756652832
+      },
+      {
+        "id": "573a1399f29313caabced055",
+        "title": "Dolly Dearest",
+        "vectorPosition": 15,
+        "vectorScore": 0.7382231950759888
+      },
+      {
+        "id": "573a13cbf29313caabd7ecf6",
+        "title": "Lego: The Adventures of Clutch Powers",
+        "vectorPosition": 16,
+        "vectorScore": 0.7381722927093506
+      },
+      {
+        "id": "573a1398f29313caabce98d9",
+        "title": "Joey",
+        "vectorPosition": 17,
+        "vectorScore": 0.7380286455154419
+      },
+      {
+        "id": "573a1398f29313caabcea63f",
+        "title": "Dolls",
+        "vectorPosition": 18,
+        "vectorScore": 0.737722635269165
+      },
+      {
+        "id": "573a13bcf29313caabd57306",
+        "title": "The Velveteen Rabbit",
+        "vectorPosition": 19,
+        "vectorScore": 0.7367181777954102
+      },
+      {
+        "id": "573a1398f29313caabcebde5",
+        "title": "Child's Play 2",
+        "vectorPosition": 20,
+        "vectorScore": 0.7365175485610962
+      },
+      {
+        "id": "573a13a0f29313caabd04f91",
+        "title": "Manolito Four Eyes",
+        "vectorPosition": 21,
+        "vectorScore": 0.736293613910675
+      },
+      {
+        "id": "573a1398f29313caabce8f5a",
+        "title": "Andrè and Wally B.",
+        "vectorPosition": 22,
+        "vectorScore": 0.7360314130783081
+      },
+      {
+        "id": "573a13b5f29313caabd451a5",
+        "title": "Hibernation",
+        "vectorPosition": 23,
+        "vectorScore": 0.7350661754608154
+      },
+      {
+        "id": "573a1391f29313caabcd6e2a",
+        "title": "One Week",
+        "vectorPosition": 24,
+        "vectorScore": 0.7349317073822021
+      },
+      {
+        "id": "573a13ccf29313caabd82997",
+        "title": "Ted",
+        "vectorPosition": 25,
+        "vectorScore": 0.7344379425048828
+      },
+      {
+        "id": "573a139ef29313caabcfc211",
+        "title": "Babes in Toyland",
+        "vectorPosition": 26,
+        "vectorScore": 0.7343623638153076
+      },
+      {
+        "id": "573a13c3f29313caabd6a095",
+        "title": "Sebastian's Voodoo",
+        "vectorPosition": 27,
+        "vectorScore": 0.7341904640197754
+      },
+      {
+        "id": "573a13d7f29313caabda5079",
+        "title": "The Deposit",
+        "vectorPosition": 28,
+        "vectorScore": 0.7338812947273254
+      },
+      {
+        "id": "573a13b4f29313caabd4070d",
+        "title": "Paragraph 78",
+        "vectorPosition": 29,
+        "vectorScore": 0.7338638305664062
+      },
+      {
+        "id": "573a139af29313caabcef39b",
+        "title": "The Indian in the Cupboard",
+        "vectorPosition": 30,
+        "vectorScore": 0.7337950468063354
+      },
+      {
+        "id": "573a13d6f29313caabd9e24c",
+        "title": "Arcadia",
+        "vectorPosition": 31,
+        "vectorScore": 0.7328770160675049
+      },
+      {
+        "id": "573a13bbf29313caabd55578",
+        "title": "CJ7",
+        "vectorPosition": 32,
+        "vectorScore": 0.7320163249969482
+      },
+      {
+        "id": "573a13dcf29313caabdb27b1",
+        "title": "It's Such a Beautiful Day",
+        "vectorPosition": 33,
+        "vectorScore": 0.7308300733566284
+      },
+      {
+        "id": "573a139af29313caabcf0014",
+        "title": "Jingle All the Way",
+        "vectorPosition": 34,
+        "vectorScore": 0.7307196259498596
+      },
+      {
+        "id": "573a13dcf29313caabdb2dec",
+        "title": "Anomalisa",
+        "vectorPosition": 35,
+        "vectorScore": 0.730536937713623
+      },
+      {
+        "id": "573a1399f29313caabced3f3",
+        "title": "Out on a Limb",
+        "vectorPosition": 36,
+        "vectorScore": 0.730149507522583
+      },
+      {
+        "id": "573a1399f29313caabcecfb6",
+        "title": "Child's Play 3",
+        "vectorPosition": 37,
+        "vectorScore": 0.7297698855400085
+      },
+      {
+        "id": "573a139af29313caabcf15e4",
+        "title": "Small Soldiers",
+        "vectorPosition": 38,
+        "vectorScore": 0.7294527888298035
+      },
+      {
+        "id": "573a1398f29313caabcea570",
+        "title": "The Care Bears Adventure in Wonderland",
+        "vectorPosition": 39,
+        "vectorScore": 0.7290370464324951
+      },
+      {
+        "id": "573a13cdf29313caabd84647",
+        "title": "Madonna's Pig",
+        "vectorPosition": 40,
+        "vectorScore": 0.7290008068084717
+      },
+      {
+        "id": "573a13b5f29313caabd43054",
+        "title": "Air Buddies",
+        "vectorPosition": 41,
+        "vectorScore": 0.7287829518318176
+      },
+      {
+        "id": "573a1399f29313caabcec250",
+        "title": "Problem Child",
+        "vectorPosition": 42,
+        "vectorScore": 0.7287043333053589
+      },
+      {
+        "id": "573a139df29313caabcfa068",
+        "title": "The Adventures of Elmo in Grouchland",
+        "vectorPosition": 43,
+        "vectorScore": 0.7285107374191284
+      },
+      {
+        "id": "573a13b3f29313caabd3c8f2",
+        "title": "9",
+        "vectorPosition": 44,
+        "vectorScore": 0.7277883291244507
+      },
+      {
+        "id": "573a13edf29313caabdd45c1",
+        "title": "Finders Keepers",
+        "vectorPosition": 45,
+        "vectorScore": 0.7275742292404175
+      },
+      {
+        "id": "573a1394f29313caabcdf902",
+        "title": "Knock on Wood",
+        "vectorPosition": 46,
+        "vectorScore": 0.7275593280792236
+      },
+      {
+        "id": "573a1399f29313caabceda1c",
+        "title": "Dennis the Menace",
+        "vectorPosition": 47,
+        "vectorScore": 0.7271033525466919
+      },
+      {
+        "id": "573a139af29313caabcf0e67",
+        "title": "Barney's Great Adventure",
+        "vectorPosition": 48,
+        "vectorScore": 0.7269916534423828
+      },
+      {
+        "id": "573a1395f29313caabce2c91",
+        "title": "Misunderstood",
+        "vectorPosition": 49,
+        "vectorScore": 0.726631760597229
+      },
+      {
+        "id": "573a1399f29313caabced18b",
+        "title": "Honey I Blew Up the Kid",
+        "vectorPosition": 50,
+        "vectorScore": 0.7265589833259583
+      }
+    ],
+    "voyageCandidateIds": [
+      "573a13b2f29313caabd3ac0d",
+      "573a139af29313caabcf0d8b",
+      "573a1398f29313caabceb2c0",
+      "573a13ecf29313caabdd2280",
+      "573a13ddf29313caabdb4773",
+      "573a13c6f29313caabd7350c",
+      "573a13a4f29313caabd10947",
+      "573a13bff29313caabd5f948",
+      "573a1399f29313caabced607",
+      "573a1396f29313caabce5511",
+      "573a13c4f29313caabd6c717",
+      "573a13a6f29313caabd18593",
+      "573a13ccf29313caabd821f7",
+      "573a1399f29313caabced055",
+      "573a13cbf29313caabd7ecf6",
+      "573a1398f29313caabce98d9",
+      "573a1398f29313caabcea63f",
+      "573a13bcf29313caabd57306",
+      "573a1398f29313caabcebde5",
+      "573a13a0f29313caabd04f91",
+      "573a1398f29313caabce8f5a",
+      "573a13b5f29313caabd451a5",
+      "573a1391f29313caabcd6e2a",
+      "573a13ccf29313caabd82997",
+      "573a139ef29313caabcfc211",
+      "573a13c3f29313caabd6a095",
+      "573a13d7f29313caabda5079",
+      "573a13b4f29313caabd4070d",
+      "573a139af29313caabcef39b",
+      "573a13d6f29313caabd9e24c"
+    ],
+    "rerankedResults": null,
+    "recommendations": null
+  }
+]

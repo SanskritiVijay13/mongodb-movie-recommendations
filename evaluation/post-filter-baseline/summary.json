@@ -1,0 +1,367 @@
+[
+  {
+    "scenario": "movie-only",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 5,
+    "failed": 0,
+    "latencyMs": {
+      "vector": {
+        "n": 5,
+        "min": 363.2288749999998,
+        "median": 372.7265830000001,
+        "max": 384.3595409999998
+      },
+      "postFilter": {
+        "n": 5,
+        "min": 0.926499999999578,
+        "median": 0.99350000000004,
+        "max": 1.3220420000002377
+      },
+      "rerank": {
+        "n": 5,
+        "min": 370.93216600000005,
+        "median": 379.78891699999986,
+        "max": 444.781708
+      },
+      "total": {
+        "n": 5,
+        "min": 763.733041,
+        "median": 771.1189169999998,
+        "max": 844.1602499999999
+      }
+    },
+    "counts": {
+      "retrieved": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "max": 50
+      },
+      "watchedExcluded": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "otherExcluded": {
+        "n": 5,
+        "min": 1,
+        "median": 1,
+        "max": 1
+      },
+      "eligible": {
+        "n": 5,
+        "min": 49,
+        "median": 49,
+        "max": 49
+      },
+      "sentToVoyage": {
+        "n": 5,
+        "min": 30,
+        "median": 30,
+        "max": 30
+      },
+      "returned": {
+        "n": 5,
+        "min": 10,
+        "median": 10,
+        "max": 10
+      }
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "light",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 5,
+    "failed": 0,
+    "latencyMs": {
+      "vector": {
+        "n": 5,
+        "min": 363.24195899999904,
+        "median": 369.42970799999966,
+        "max": 380.1405420000001
+      },
+      "postFilter": {
+        "n": 5,
+        "min": 0.787333999999646,
+        "median": 0.9464170000010199,
+        "max": 1.2990839999993113
+      },
+      "rerank": {
+        "n": 5,
+        "min": 364.3891250000015,
+        "median": 378.4685840000002,
+        "max": 419.6599579999993
+      },
+      "total": {
+        "n": 5,
+        "min": 758.3226249999998,
+        "median": 761.9105419999996,
+        "max": 808.6764580000008
+      }
+    },
+    "counts": {
+      "retrieved": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "max": 50
+      },
+      "watchedExcluded": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "otherExcluded": {
+        "n": 5,
+        "min": 1,
+        "median": 1,
+        "max": 1
+      },
+      "eligible": {
+        "n": 5,
+        "min": 49,
+        "median": 49,
+        "max": 49
+      },
+      "sentToVoyage": {
+        "n": 5,
+        "min": 30,
+        "median": 30,
+        "max": 30
+      },
+      "returned": {
+        "n": 5,
+        "min": 10,
+        "median": 10,
+        "max": 10
+      }
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "moderate",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 5,
+    "failed": 0,
+    "latencyMs": {
+      "vector": {
+        "n": 5,
+        "min": 371.4632500000007,
+        "median": 375.9387910000005,
+        "max": 412.86483299999963
+      },
+      "postFilter": {
+        "n": 5,
+        "min": 0.7834169999987353,
+        "median": 0.8548749999990832,
+        "max": 0.8777500000014697
+      },
+      "rerank": {
+        "n": 5,
+        "min": 373.1920420000006,
+        "median": 384.1501669999998,
+        "max": 393.28241700000035
+      },
+      "total": {
+        "n": 5,
+        "min": 767.9797909999998,
+        "median": 782.8546659999993,
+        "max": 824.6689999999999
+      }
+    },
+    "counts": {
+      "retrieved": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "max": 50
+      },
+      "watchedExcluded": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "otherExcluded": {
+        "n": 5,
+        "min": 1,
+        "median": 1,
+        "max": 1
+      },
+      "eligible": {
+        "n": 5,
+        "min": 49,
+        "median": 49,
+        "max": 49
+      },
+      "sentToVoyage": {
+        "n": 5,
+        "min": 30,
+        "median": 30,
+        "max": 30
+      },
+      "returned": {
+        "n": 5,
+        "min": 10,
+        "median": 10,
+        "max": 10
+      }
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "heavy",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 5,
+    "failed": 0,
+    "latencyMs": {
+      "vector": {
+        "n": 5,
+        "min": 366.2695829999975,
+        "median": 382.03220800000054,
+        "max": 397.5761249999996
+      },
+      "postFilter": {
+        "n": 5,
+        "min": 0.6154999999998836,
+        "median": 0.7615829999995185,
+        "max": 1.0068339999997988
+      },
+      "rerank": {
+        "n": 5,
+        "min": 382.4058750000004,
+        "median": 385.06108400000085,
+        "max": 618.1715000000022
+      },
+      "total": {
+        "n": 5,
+        "min": 769.1919159999998,
+        "median": 784.1739170000001,
+        "max": 1033.034083999999
+      }
+    },
+    "counts": {
+      "retrieved": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "max": 50
+      },
+      "watchedExcluded": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "max": 0
+      },
+      "otherExcluded": {
+        "n": 5,
+        "min": 1,
+        "median": 1,
+        "max": 1
+      },
+      "eligible": {
+        "n": 5,
+        "min": 49,
+        "median": 49,
+        "max": 49
+      },
+      "sentToVoyage": {
+        "n": 5,
+        "min": 30,
+        "median": 30,
+        "max": 30
+      },
+      "returned": {
+        "n": 5,
+        "min": 10,
+        "median": 10,
+        "max": 10
+      }
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "similar-to-seed",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 5,
+    "failed": 0,
+    "latencyMs": {
+      "vector": {
+        "n": 5,
+        "min": 368.2702079999981,
+        "median": 378.50833299999795,
+        "max": 382.2873330000002
+      },
+      "postFilter": {
+        "n": 5,
+        "min": 0.3090830000001006,
+        "median": 0.3815409999988333,
+        "max": 0.7452919999996084
+      },
+      "rerank": {
+        "n": 5,
+        "min": 352.6610830000027,
+        "median": 362.11162500000137,
+        "max": 370.7805410000001
+      },
+      "total": {
+        "n": 5,
+        "min": 749.755624999998,
+        "median": 756.663999999997,
+        "max": 764.1102079999982
+      }
+    },
+    "counts": {
+      "retrieved": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "max": 50
+      },
+      "watchedExcluded": {
+        "n": 5,
+        "min": 30,
+        "median": 30,
+        "max": 30
+      },
+      "otherExcluded": {
+        "n": 5,
+        "min": 1,
+        "median": 1,
+        "max": 1
+      },
+      "eligible": {
+        "n": 5,
+        "min": 19,
+        "median": 19,
+        "max": 19
+      },
+      "sentToVoyage": {
+        "n": 5,
+        "min": 19,
+        "median": 19,
+        "max": 19
+      },
+      "returned": {
+        "n": 5,
+        "min": 10,
+        "median": 10,
+        "max": 10
+      }
+    },
+    "fewerThan30Eligible": 5,
+    "fewerThan10Returned": 0
+  }
+]

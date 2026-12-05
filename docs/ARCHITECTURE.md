@@ -31,7 +31,7 @@ Atlas database trigger maintains `movies.fullplot_embedding` when `fullplot` cha
 | `POST` | `/viewing` | `postViewing.js` | Yes |
 | `GET` | `/recommendation` | `getRecommendation.js` | Yes |
 | `POST` | `/find-by-plot` | `searchMovies.js` | Yes |
-| `POST` | `/because-you-watched` | `becauseYouWatched.js` | No |
+| `POST` | `/because-you-watched` | `becauseYouWatched.js` | Yes |
 
 Auth: query param `secret` must match `SECRET` / `config.secret`.
 
@@ -55,7 +55,7 @@ Auth: query param `secret` must match `SECRET` / `config.secret`.
 
 ### 3. Because-you-watched — `POST /because-you-watched`
 
-Given a `movieId`: AutoEmbed vector retrieve → eligibility/dedupe → shared Voyage rerank → top 10. Diagnostic metadata overlaps are recorded but not used for ranking. Not wired in the React tabs.
+The Recommendations tab sends a `customerId`. The endpoint uses the newest watched movie with a plot unless the request supplies a `movieId`. Atlas excludes the seed and watched IDs before retrieval. The endpoint then checks eligibility and duplicates, reranks with Voyage, and returns up to 10 titles. Metadata overlaps are returned for diagnostics.
 
 ## Data model (app-facing)
 

@@ -52,22 +52,7 @@ The application works from the data in the [`movies` collection of the `sample_m
 
 `POST /find-by-plot` and `POST /because-you-watched` send plain text to MongoDB Vector Search. Atlas uses `voyage-4-lite` to embed existing and updated `fullplot` values and incoming queries. [MongoDB Automated Embedding documentation](https://www.mongodb.com/docs/vector-search/crud-embeddings/automated-embedding/)
 
-Run the following in `mongosh` to create the vector index for these endpoints. The name must match `moviesVectorIndex` in the backend config. If your cluster already has a manual vector index named `movie-recommendation`, use a new name for the Automated Embedding index and update `moviesVectorIndex` accordingly. [src/config.js](src/config.js)
-
-```js
-use sample_mflix
-
-db.movies.createSearchIndex("movie-recommendation", "vectorSearch", {
-  fields: [
-    {
-      type: "autoEmbed",
-      path: "fullplot",
-      model: "voyage-4-lite",
-      modality: "text"
-    }
-  ]
-})
-```
+From the repository root, run `load("Atlas/vectorIndex.js")` in `mongosh` to create the index. The name must match `moviesVectorIndex` in the backend config. If you already have a manual vector index with that name, choose a different name in both the script and config. The `_id` filter field is required by `POST /because-you-watched`. [Index definition](Atlas/vectorIndex.js) · [Backend config](src/config.js)
 
 ### Create the title search index
 

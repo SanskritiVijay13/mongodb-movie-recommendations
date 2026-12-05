@@ -1,0 +1,117 @@
+[
+  {
+    "scenario": "movie-only",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 0,
+    "failed": 5,
+    "latencyMs": {
+      "vector": null,
+      "postFilter": null,
+      "rerank": null,
+      "total": null
+    },
+    "counts": {
+      "retrieved": null,
+      "watchedExcluded": null,
+      "otherExcluded": null,
+      "eligible": null,
+      "sentToVoyage": null,
+      "returned": null
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "light",
+    "fixtureAvailable": true,
+    "measured": 5,
+    "successful": 0,
+    "failed": 5,
+    "latencyMs": {
+      "vector": null,
+      "postFilter": null,
+      "rerank": null,
+      "total": null
+    },
+    "counts": {
+      "retrieved": null,
+      "watchedExcluded": null,
+      "otherExcluded": null,
+      "eligible": null,
+      "sentToVoyage": null,
+      "returned": null
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "moderate",
+    "fixtureAvailable": true,
+    "measured": 4,
+    "successful": 0,
+    "failed": 4,
+    "latencyMs": {
+      "vector": null,
+      "postFilter": null,
+      "rerank": null,
+      "total": null
+    },
+    "counts": {
+      "retrieved": null,
+      "watchedExcluded": null,
+      "otherExcluded": null,
+      "eligible": null,
+      "sentToVoyage": null,
+      "returned": null
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "heavy",
+    "fixtureAvailable": true,
+    "measured": 0,
+    "successful": 0,
+    "failed": 0,
+    "latencyMs": {
+      "vector": null,
+      "postFilter": null,
+      "rerank": null,
+      "total": null
+    },
+    "counts": {
+      "retrieved": null,
+      "watchedExcluded": null,
+      "otherExcluded": null,
+      "eligible": null,
+      "sentToVoyage": null,
+      "returned": null
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  },
+  {
+    "scenario": "similar-to-seed",
+    "fixtureAvailable": true,
+    "measured": 0,
+    "successful": 0,
+    "failed": 0,
+    "latencyMs": {
+      "vector": null,
+      "postFilter": null,
+      "rerank": null,
+      "total": null
+    },
+    "counts": {
+      "retrieved": null,
+      "watchedExcluded": null,
+      "otherExcluded": null,
+      "eligible": null,
+      "sentToVoyage": null,
+      "returned": null
+    },
+    "fewerThan30Eligible": 0,
+    "fewerThan10Returned": 0
+  }
+]

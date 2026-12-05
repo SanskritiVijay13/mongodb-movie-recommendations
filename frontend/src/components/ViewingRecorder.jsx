@@ -1,5 +1,11 @@
 import { useState } from 'react';
 
+const ratingOptions = [
+  { value: -1, label: '👎 Disliked', style: 'dislike' },
+  { value: 0, label: '😐 Neutral', style: 'neutral' },
+  { value: 1, label: '👍 Liked', style: 'like' },
+];
+
 function ViewingRecorder({ apiSecret, customerId, movie, onClose, onRecorded }) {
   const [completed, setCompleted] = useState(true);
   const [rating, setRating] = useState(0);
@@ -77,27 +83,16 @@ function ViewingRecorder({ apiSecret, customerId, movie, onClose, onRecorded }) 
             <div className="form-group">
               <label>How did you feel about it?</label>
               <div className="rating-buttons">
-                <button
-                  type="button"
-                  className={`rating-btn ${rating === -1 ? 'active dislike' : ''}`}
-                  onClick={() => setRating(-1)}
-                >
-                  👎 Disliked
-                </button>
-                <button
-                  type="button"
-                  className={`rating-btn ${rating === 0 ? 'active neutral' : ''}`}
-                  onClick={() => setRating(0)}
-                >
-                  😐 Neutral
-                </button>
-                <button
-                  type="button"
-                  className={`rating-btn ${rating === 1 ? 'active like' : ''}`}
-                  onClick={() => setRating(1)}
-                >
-                  👍 Liked
-                </button>
+                {ratingOptions.map(({ value, label, style }) => (
+                  <button
+                    key={value}
+                    type="button"
+                    className={`rating-btn ${rating === value ? `active ${style}` : ''}`}
+                    onClick={() => setRating(value)}
+                  >
+                    {label}
+                  </button>
+                ))}
               </div>
             </div>
 

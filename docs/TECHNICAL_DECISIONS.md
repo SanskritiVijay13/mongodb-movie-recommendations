@@ -55,16 +55,16 @@ Concise record of choices visible in the codebase. Not a full ADR set — add a 
 **Decision:** `VoyageAIClient` `environment: 'https://ai.mongodb.com/v1'`.  
 **Why:** Use MongoDB Atlas Model API keys from the app. The Atlas trigger still calls `api.voyageai.com` with App Services secret `VOYAGE-API-KEY`.
 
-## TD-10 — Because-you-watched customer seed + viewed exclusion
+## TD-10 — Because-you-watched seed selection and pre-filtering
 
-**Decision:** `POST /because-you-watched` accepts `customerId` and/or `movieId`. With `customerId`, seed is the newest `viewedMovies` entry that has `fullplot`; recommendations drop seed + viewed IDs in eligibility.  
-**Why:** Reuse the AutoEmbed + Voyage path for a Netflix-style row without a parallel retriever. Newest-with-plot matches the “Because you watched X” label better than favourite scoring.  
-**Trade-off:** The AutoEmbed index on `fullplot` rejected `_id` as a `$vectorSearch` filter on the current cluster, so exclusion is post-retrieval (eligibility), not ANN pre-filter.  
-**Where:** `src/endpoints/becauseYouWatched.js`, UI `frontend/src/components/BecauseYouWatched.jsx`.
+`POST /because-you-watched` accepts `customerId`, `movieId`, or both. An explicit movie takes precedence. Otherwise, the endpoint uses the newest watched movie with a plot. The default query excludes the seed and watched BSON ObjectIds with `$vectorSearch.filter._id.$nin`. After retrieval, the endpoint still checks IDs, duplicate titles, and missing titles or plots. Deployments need the `_id` filter field on the AutoEmbed index and should wait for the index to become ready before deploying the endpoint. [Index definition](../Atlas/vectorIndex.js)
+
+The fixed Toy Story benchmark used `voyage-4-lite`, 1,000 candidates, a vector limit of 50, a Voyage shortlist of up to 30, and a final limit of 10. Both variants ran one warm-up and five measured iterations per scenario. For history containing the nearest neighbours, pre-filtering raised eligible candidates from 19 to 49, filled all 30 Voyage slots, and eliminated shortlist starvation in all five runs. Both variants returned 10 recommendations, with seven shared IDs. The other four scenarios already filled the Voyage shortlist with post-filtering. [Post-filter baseline](../evaluation/post-filter-baseline/README.md) · [Pre-filter comparison](../evaluation/pre-filter-benchmark/README.md)
+
+In the similar-history scenario, median vector latency rose from 379 to 389 ms, Voyage latency from 362 to 416 ms, and total latency from 757 to 834 ms. Voyage processed 13,298 tokens per run versus 8,420 for the shorter shortlist. The larger input plausibly contributed to the increase. The sequential runs also showed variability with equal input sizes, so service and network effects cannot be isolated. The decision prioritizes keeping the shortlist full when watched titles overlap heavily with retrieval. Both benchmark modes remain available with the same saved fixtures. [Benchmark script](../evaluation/benchmarkBecauseYouWatched.js)
 
 ## Open / follow-ups
 
 - `autocomplete_title` index is required by code but not created in `Atlas/vectorIndex.js` / README.
 - Some `Atlas/` helpers reference DB name `movie_recommendations`; app config uses `sample_mflix`.
 - Runtime requires env overrides for URI, secret, and Voyage key (`src/index.js`). `src/config.js` keeps those fields empty on purpose.
-- If Atlas adds `_id` (and optionally `type`) as filter fields on the AutoEmbed vector index, move BYW viewed exclusion into `$vectorSearch.filter` for better recall under large histories.
