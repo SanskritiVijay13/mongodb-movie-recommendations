@@ -112,6 +112,60 @@ function buildRecommendationSignals(
 }
 
 
+const movieProjection = {
+  title: 1,
+  fullplot: 1,
+  genres: 1,
+  directors: 1,
+  writers: 1,
+  cast: 1,
+  languages: 1,
+  year: 1,
+  type: 1,
+  poster: 1
+};
+
+
+function toObjectId(value) {
+  if (value instanceof ObjectId) {
+    return value;
+  }
+
+  const hex =
+    value?.$oid ||
+    value;
+
+  if (
+    !hex ||
+    !ObjectId.isValid(hex)
+  ) {
+    return null;
+  }
+
+  return new ObjectId(hex);
+}
+
+
+async function findSeedMovieWithFullplot(
+  moviesCollection,
+  movieIds
+) {
+  for (const movieId of movieIds) {
+    const movie =
+      await moviesCollection.findOne(
+        { _id: movieId },
+        { projection: movieProjection }
+      );
+
+    if (movie?.fullplot) {
+      return movie;
+    }
+  }
+
+  return null;
+}
+
+
 /*
  * =========================================================
  * ENDPOINT
@@ -150,26 +204,34 @@ export default async function becauseYouWatched(
     /*
      * =====================================================
      * INPUT
+     *
+     * Accept customerId and/or movieId:
+     * - customerId only → seed from newest viewing with fullplot
+     * - movieId only → current title-only behaviour
+     * - both → use movieId as seed, exclude that customer's viewed set
      * =====================================================
      */
 
-    const { movieId } =
-      req.body;
+    const {
+      movieId,
+      customerId
+    } = req.body || {};
 
 
-    if (!movieId) {
+    if (!movieId && !customerId) {
       return res
         .status(400)
         .json({
           error:
-            'movieId is required'
+            'movieId or customerId is required'
         });
     }
 
 
     if (
+      movieId &&
       !ObjectId.isValid(
-        movieId
+        movieId?.$oid || movieId
       )
     ) {
       return res
@@ -193,58 +255,131 @@ export default async function becauseYouWatched(
 
     /*
      * =====================================================
-     * 1. FETCH WATCHED MOVIE
+     * 1. RESOLVE SEED MOVIE (+ optional viewed exclusion)
      * =====================================================
      */
 
-    const watchedMovie =
-      await moviesCollection.findOne(
-        {
-          _id:
-            new ObjectId(
-              movieId
-            )
-        },
-        {
-          projection: {
-            title: 1,
-            fullplot: 1,
+    let viewedIds = [];
+    let watchedMovie = null;
 
-            genres: 1,
-            directors: 1,
-            writers: 1,
-            cast: 1,
-            languages: 1,
 
-            year: 1,
-            type: 1,
+    if (customerId) {
+      const customerCollection =
+        db.collection(
+          config.customerCollection
+        );
 
-            poster: 1
-          }
+      const customer =
+        await customerCollection.findOne(
+          { _id: customerId },
+          { projection: { viewedMovies: 1 } }
+        );
+
+      const viewedMovies =
+        customer?.viewedMovies || [];
+
+      if (viewedMovies.length === 0) {
+        return res
+          .status(404)
+          .json({
+            message:
+              `No viewed movies for customer ${customerId}`
+          });
+      }
+
+      viewedIds =
+        viewedMovies
+          .map(viewing =>
+            toObjectId(viewing.movieId)
+          )
+          .filter(Boolean);
+
+
+      if (movieId) {
+        const seedId =
+          toObjectId(movieId);
+
+        watchedMovie =
+          await moviesCollection.findOne(
+            { _id: seedId },
+            { projection: movieProjection }
+          );
+
+        if (!watchedMovie) {
+          return res
+            .status(404)
+            .json({
+              error:
+                'Movie not found'
+            });
         }
+
+        if (!watchedMovie.fullplot) {
+          return res
+            .status(400)
+            .json({
+              error:
+                'Movie does not have a fullplot'
+            });
+        }
+      } else {
+        watchedMovie =
+          await findSeedMovieWithFullplot(
+            moviesCollection,
+            viewedIds
+          );
+
+        if (!watchedMovie) {
+          return res
+            .status(404)
+            .json({
+              message:
+                'No suitable seed movie with fullplot'
+            });
+        }
+      }
+    } else {
+      const seedId =
+        toObjectId(movieId);
+
+      watchedMovie =
+        await moviesCollection.findOne(
+          { _id: seedId },
+          { projection: movieProjection }
+        );
+
+      if (!watchedMovie) {
+        return res
+          .status(404)
+          .json({
+            error:
+              'Movie not found'
+          });
+      }
+
+      if (!watchedMovie.fullplot) {
+        return res
+          .status(400)
+          .json({
+            error:
+              'Movie does not have a fullplot'
+          });
+      }
+    }
+
+
+    const excludeIds = [
+      ...viewedIds,
+      watchedMovie._id
+    ];
+
+
+    const excludeIdStrings =
+      new Set(
+        excludeIds.map(id =>
+          id.toString()
+        )
       );
-
-
-    if (!watchedMovie) {
-      return res
-        .status(404)
-        .json({
-          error:
-            'Movie not found'
-        });
-    }
-
-
-    if (
-      !watchedMovie.fullplot
-    ) {
-      return res
-        .status(400)
-        .json({
-          error:
-            'Movie does not have a fullplot'
-        });
-    }
 
 
     /*
@@ -259,6 +394,11 @@ export default async function becauseYouWatched(
      * We retrieve 50 results so that Voyage gets access
      * to relevant movies that may be deeper in the ANN
      * result set.
+     *
+     * Viewed-title exclusion for customer-scoped requests
+     * happens in eligibility below. The AutoEmbed index on
+     * path `fullplot` does not accept `_id` as a vector
+     * search filter in the current Atlas index definition.
      */
 
     const searchPipeline = [
@@ -286,19 +426,7 @@ export default async function becauseYouWatched(
 
       {
         $project: {
-          title: 1,
-          fullplot: 1,
-
-          genres: 1,
-          directors: 1,
-          writers: 1,
-          cast: 1,
-          languages: 1,
-
-          year: 1,
-          type: 1,
-
-          poster: 1,
+          ...movieProjection,
 
           vectorScore: {
             $meta:
@@ -368,11 +496,12 @@ export default async function becauseYouWatched(
         movie => {
 
           /*
-           * Exclude exact watched document.
+           * Exclude seed and (when customer-scoped) already-viewed titles.
            */
           if (
-            movie._id.toString() ===
-            watchedMovie._id.toString()
+            excludeIdStrings.has(
+              movie._id.toString()
+            )
           ) {
             return false;
           }

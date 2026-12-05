@@ -272,6 +272,114 @@
   margin-bottom: 15px;
 }
 
+/* Because you watched row */
+.because-you-watched {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.because-you-watched-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.because-you-watched-header h2 {
+  color: #333;
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.because-you-watched-refresh {
+  padding: 8px 16px;
+  background: white;
+  border: 2px solid #00684A;
+  color: #00684A;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.because-you-watched-refresh:hover:not(:disabled) {
+  background: #00684A;
+  color: white;
+}
+
+.because-you-watched-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.because-you-watched-empty {
+  color: #666;
+  margin: 0;
+}
+
+.because-you-watched-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+}
+
+.because-you-watched-card {
+  flex: 0 0 160px;
+  scroll-snap-align: start;
+  background: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.because-you-watched-poster {
+  width: 100%;
+  height: 240px;
+  background: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.because-you-watched-poster.placeholder {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.because-you-watched-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.because-you-watched-card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.because-you-watched-card-body h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.3;
+}
+
+.because-you-watched-card-body .record-viewing-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.85rem;
+}
+
 /* Modal */
 .modal-overlay {
   position: fixed;

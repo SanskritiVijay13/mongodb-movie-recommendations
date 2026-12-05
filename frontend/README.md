@@ -55,6 +55,7 @@ The app will be available at `http://localhost:5173`
 2. Click the "Get Recommendation" tab
 3. Click "Get Recommendation" button
 4. View your personalized recommendation based on your viewing history
+5. Below that, the **Because you watched** row loads similar titles from your most recent viewing (refresh after recording new viewings)
 
 ### Record a Viewing
 
@@ -67,6 +68,7 @@ The app will be available at `http://localhost:5173`
 
 - `POST /find-by-plot` - Search movies by plot description
 - `GET /recommendation` - Get personalized recommendations
+- `POST /because-you-watched` - Because you watched row (seed from customer history)
 - `POST /viewing` - Record a movie viewing
 
 ## Technology Stack

@@ -1,10 +1,21 @@
 # MongoDB Movie Recommendation Engine
-The purpose of the code in this repo is to demonstrate how to build a recommendation engine using Voyage AI and MongoDB Atlas.
+This project demonstrates movie search and recommendations using MongoDB Atlas Automated Embedding and Voyage AI reranking.
 
 This repository includes both a backend API (Node.js/Express) and a frontend web application (React) for searching movies and getting personalized recommendations.
 
+## Project context (agents & contributors)
+
+Shared, concise docs for Cursor / Pstack / Codex (and humans):
+
+- [`AGENTS.md`](AGENTS.md) — entry point and working rules
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — current implementation
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — done vs planned
+- [`docs/TECHNICAL_DECISIONS.md`](docs/TECHNICAL_DECISIONS.md) — durable technical choices
+
+This README remains the runbook for Atlas setup, env vars, and endpoint contracts.
+
 ## Endpoints
-The application provides these 4 endpoints:
+The application provides these endpoints:
 - `GET movie`. Provide query parameters for `id` (`_id` of the document in the `movies` collection) and for `secret` (must match the value set in the backend). Returns the movie details.
 - `POST viewing`. Provide query parameter for `secret` (must match the value set in the backend). Body contains details of the viewing being added:
 
@@ -18,7 +29,8 @@ The application provides these 4 endpoints:
 }
 ```
 
-- `GET recommendation`. Provide query parameters for `customerId` (matches `_id` in the `customers` collection) and `secret` (must match the value set in the backend). Returns the details of a movie that's similar to one the customer watched recently and enjoyed.
+- `POST /because-you-watched`. Pass `secret` as a query parameter and `movieId` in the JSON body. Returns similar movies using Automated Embedding and Voyage AI reranking.
+- `GET /recommendation`. The existing frontend Recommendations tab calls this legacy endpoint with `customerId` and `secret`. It still requires stored `fullplot_embedding` vectors and a manual vector index. Both recommendation endpoints use the same `moviesVectorIndex` setting, so the Automated Embedding setup below supports `POST /because-you-watched` only for recommendations.
 - `POST find-by-plot`. Provide query parameter for `secret` (must match the value set in the backend). Body contains the plot description:
 
 ```json
@@ -31,119 +43,57 @@ Returns the top matching movie and all matches (up to 10), reranked using Voyage
 
 ## Prerequisites
 - A MongoDB Atlas cluster [you can spin up a free MongoDB Atlas cluster following these instructions](https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/)
-- A [(free) Voyage API key](https://www.voyageai.com/)
+- A Voyage AI API key for reranking. [Voyage AI](https://www.voyageai.com/)
 
 ## Preparing your database
 The application works from the data in the [`movies` collection of the `sample_mflix` database that you can automatically create in MongoDB Atlas](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/).
 
-The `movies` collection contains a document for each movie. These documents contain a `fullplot` field, and it's this data that we'll use to find similar movies. We'll generate an embedding (vector) from the `fullplot` field and then include it as a new field in the original `movies` documents.
+### Create the Automated Embedding index
 
-The application automates the maintenance and creation of a new field in the `movies` collection named `fullplot_embedding` using an [Atlas Trigger](https://www.mongodb.com/docs/atlas/atlas-ui/triggers/). Whenever a document is inserted/replaced, or the `fullplot` field is updated, the trigger calls the Voyage AI API to generate a new vector/embedding from the new string, and stores it in the `fullplot_embedding` field.
+`POST /find-by-plot` and `POST /because-you-watched` send plain text to MongoDB Vector Search. Atlas uses `voyage-4-lite` to embed existing and updated `fullplot` values and incoming queries. [MongoDB Automated Embedding documentation](https://www.mongodb.com/docs/vector-search/crud-embeddings/automated-embedding/)
 
-### Setting up the MongoDB Atlas trigger
-Start configuring the [MongoDB Atlas trigger](https://www.mongodb.com/docs/atlas/atlas-ui/triggers/) as shown here:
-
-![Atlas UI, where the "Enable" toggle is off. Trigger type is Database. Watch against is Collection, Cluster Name is Cluster0, Database name is sample_mflix, Collection Name is movies, Operation type == Insert Document + Update Document + Replace Document](public/images/configure_trigger_1.png)
-
-Note that the `Enable` toggle should be turned off at this point, as the trigger will fail until the Atlas Secret has been configured.
-
-Continue configuring the trigger:
-
-![Atlas UI showing Auto-Resume toggle turned on, Event Ordering to on, and Skip Events On Re-Enable to off](public/images/configure_trigger_2.png)
-
-Note that `Event Ordering` is enabled, preventing lots of trigger invocations running in parallel.  This ensures that we don't exceed the Voyage AI free-tier rate limit when making a bulk change to `movies` collection.
-
-Set the `Event Type` to `Function` and paste in the code from [Atlas/plotChangeTrigger.js](Atlas/plotChangeTrigger.js):
-
-![Atlas UI showing Event Type set to function and javascript code in the Function code box](public/images/configure_trigger_3.png)
-
-Set a Match Expression ([Atlas/triggerMatchExpression.json](Atlas/triggerMatchExpression.json)) so that the resources aren't wasted running if the movie document is updated, but the `fullplot` field hasn't been changed:
-
-![Atlas UI showing a Match Expression being added](public/images/configure_trigger_4.png)
-
-Optionally, name the trigger, and then `Save` it.
-
-#### Define the `VOYAGE-API-KEY` Atlas secret
-
-Return to the Triggers overview and select the "Linked App Service" link:
-
-![Atlas UI with a link to the "triggers" app](public/images/configure_trigger_5.png)
-
-Select `Values` from the App Services menu and then click on "Create New Value". 
-
-Select `SECRET`, set the name to `VOYAGE-API-KEY`, and the value to the key that you got from the [Voyage AI site](https://www.voyageai.com/) as part of the prerequisites:
-
-![Atlas UI configuring a secret named VOYAGE-API-KEY](public/images/configure_trigger_6.png)
-
-To access the secret from the trigger code, it needs to be wrapped in a value (again named `VOYAGE-API-KEY`):
-
-![Atlas UI configuring a value linked to the VOYAGE-API-KEY secret](public/images/configure_trigger_7.png)
-
-Return to the trigger definition and enable the trigger:
-
-![Atlas UI setting the Enable toggle to on for the trigger](public/images/configure_trigger_8.png)
-
-### Adding the embeddings
-
-The trigger is now active, and so we can update `fullplot` in all of the `movies` documents, and then the trigger will asynchronously request the embedding from Voyage AI, and store it in the movie document as a new field named `fullplot_embedding`:
+Run the following in `mongosh` to create the vector index for these endpoints. The name must match `moviesVectorIndex` in the backend config. If your cluster already has a manual vector index named `movie-recommendation`, use a new name for the Automated Embedding index and update `moviesVectorIndex` accordingly. [src/config.js](src/config.js)
 
 ```js
 use sample_mflix
-db.movies.updateMany(
-  { fullplot: { $type: "string" } },
-  [
-    { $set: { fullplot: { $concat: ["$fullplot", " "] } } } // Add a space to 
-                                            // the end of the fullplot string
+
+db.movies.createSearchIndex("movie-recommendation", "vectorSearch", {
+  fields: [
+    {
+      type: "autoEmbed",
+      path: "fullplot",
+      model: "voyage-4-lite",
+      modality: "text"
+    }
   ]
-);
+})
 ```
 
-This update will complete quickly, but the triggers run sequentially and so it will take some time for `fullplot_embedding` to be set in all of the movie documents.
+### Create the title search index
 
-### Create the MongoDB Atlas vector search index
-
-From the `mongosh` shell, create the vector search index using [`createSearchIndex`](https://www.mongodb.com/docs/manual/reference/method/db.collection.createSearchIndex/):
+`POST /find-by-plot` also uses the `autocomplete_title` MongoDB Search index for title matches.
 
 ```js
-use sample_mflix
-
-db.movies.createSearchIndex(
-  'movie-recommendation', // Name of the index
-  'vectorSearch',         // It's a vector search index
-  {
-    "fields": [
-      {
-        "type": "vector",
-        "path": "fullplot_embedding",  // Name of field containing the embedding
-        "numDimensions": 1024,  // Number of elements in the vector (dictated
-                                // by the embedding model used)
-        "similarity": "cosine", // Algorithm to use to determine closeness of
-                                // vectors
-        "quantization": "scalar"  // Reduce the size of the vector index by converting
-                                  // the floating point vector dimensions into
-                                  // integers
-      },
-      {
-        "type": "filter",   // Enable pre-filtering on the _id field
-        "path": "_id"
-      },
-      {
-        "type": "filter",  // Enable pre-filtering on the type field
-        "path": "type"
-      }
-    ]
+db.movies.createSearchIndex("autocomplete_title", "search", {
+  mappings: {
+    dynamic: false,
+    fields: {
+      title: [
+        { type: "autocomplete" },
+        { type: "string" }
+      ]
+    }
   }
-)
+})
 ```
 
-This index can now be used to perform a vector search on the `fullplot_embedding`, as well as [pre-filtering](https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-stage/?interface=driver&language=nodejs#std-label-vectorSearch-agg-pipeline-filter) the results on the `_id` and `type` fields.
-
+Wait for both indexes to show `READY` before trying plot search.
 
 ## Running the application endpoints
 ### Environment variables
 The application expects three environment variables to be set:
 - `MONGODB_URI`. The connection string for your MongoDB Atlas cluster (including the database username and password). The IP address of the server where the endpoints will be running need to be included in the cluster's [IP Access List](https://www.mongodb.com/docs/atlas/security/ip-access-list/).
-- `VOYAGE_API_KEY`. This can be the same as used for the MongoDB Atlas trigger.
+- `VOYAGE_API_KEY`. The backend uses this key to call the Voyage AI reranking API. Atlas manages embedding generation.
 - `SECRET`. This can be any value, it will be used by any application using the endpoints.
 
 ### Configuring the application

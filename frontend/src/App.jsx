@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import MovieSearch from './components/MovieSearch';
 import Recommendation from './components/Recommendation';
+import BecauseYouWatched from './components/BecauseYouWatched';
 import ViewingRecorder from './components/ViewingRecorder';
 import './App.css';
 
@@ -61,11 +62,18 @@ function App() {
         )}
 
         {activeTab === 'recommendations' && (
-          <Recommendation
-            apiSecret={API_SECRET}
-            customerId={customerId}
-            onMovieSelect={handleMovieSelect}
-          />
+          <>
+            <Recommendation
+              apiSecret={API_SECRET}
+              customerId={customerId}
+              onMovieSelect={handleMovieSelect}
+            />
+            <BecauseYouWatched
+              apiSecret={API_SECRET}
+              customerId={customerId}
+              onMovieSelect={handleMovieSelect}
+            />
+          </>
         )}
 
         {selectedMovie && (
