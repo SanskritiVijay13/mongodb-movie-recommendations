@@ -14,7 +14,8 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
   const [love, setLove] = useState({
     loading: false,
     error: null,
-    favourite: null,
+    seeds: [],
+    model: null,
     movies: [],
     latencyMs: null,
   });
@@ -84,12 +85,13 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
     }
   }, [apiSecret, customerId]);
 
-  const loadLoveThese = useCallback(async () => {
+  const loadLoveThese = useCallback(async (signal) => {
     if (!customerId) {
       setLove({
         loading: false,
         error: null,
-        favourite: null,
+        seeds: [],
+        model: null,
         movies: [],
         latencyMs: null,
         empty: 'Enter a profile ID to load recommendations.',
@@ -97,38 +99,44 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
       return;
     }
 
-    setLove((prev) => ({ ...prev, loading: true, error: null, empty: null }));
+    setLove({ loading: true, error: null, empty: null, seeds: [], model: null, movies: [], latencyMs: null });
     try {
       const { response, body, latencyMs } = await timedFetch(
-        `/api/recommendation?customerId=${encodeURIComponent(customerId)}&secret=${encodeURIComponent(apiSecret)}`
+        `/api/personalized-recommendations?customerId=${encodeURIComponent(customerId)}&secret=${encodeURIComponent(apiSecret)}`,
+        { signal }
       );
 
+      if (signal.aborted) return;
       if (!response.ok) {
         setLove({
           loading: false,
-          error: null,
-          favourite: null,
+          error: response.status === 404 ? null : body?.message || 'Could not load recommendations.',
+          seeds: [],
+          model: null,
           movies: [],
           latencyMs,
-          empty: body?.message || body?.Error || 'No recommendation available.',
+          empty: response.status === 404 ? body?.message || 'Record some viewings to unlock this row.' : null,
         });
         return;
       }
 
-      const movies = body.recommendation ? [body.recommendation] : [];
+      const movies = body.recommendations || [];
       setLove({
         loading: false,
         error: null,
-        favourite: body.favourite || null,
+        seeds: body.seeds || [],
+        model: body.recommendationModel || null,
         movies,
         latencyMs,
         empty: movies.length ? null : 'No recommendation available.',
       });
     } catch (err) {
+      if (signal.aborted) return;
       setLove({
         loading: false,
         error: err.message,
-        favourite: null,
+        seeds: [],
+        model: null,
         movies: [],
         latencyMs: null,
       });
@@ -137,15 +145,20 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
 
   useEffect(() => {
     loadBecauseYouWatched();
-    loadLoveThese();
-  }, [loadBecauseYouWatched, loadLoveThese, refreshKey]);
+  }, [loadBecauseYouWatched, refreshKey]);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    loadLoveThese(controller.signal);
+    return () => controller.abort();
+  }, [loadLoveThese, refreshKey]);
 
   const bywTitle = byw.seed?.title
     ? `Because you watched ${byw.seed.title}`
     : 'Because you watched';
 
-  const loveSubtitle = love.favourite?.title
-    ? `Based on your favourite: ${love.favourite.title}`
+  const loveSubtitle = love.seeds.length
+    ? `Based on: ${love.seeds.map(seed => seed.title).join(', ')}`
     : undefined;
 
   const bywDev = [];
@@ -171,8 +184,16 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
 
   const loveDev = [];
   if (love.latencyMs != null) loveDev.push(['Client latency (ms)', love.latencyMs]);
-  if (love.favourite?.title) loveDev.push(['Favourite seed', love.favourite.title]);
-  // getRecommendation does not currently return vector/rerank scores in the JSON body.
+  if (love.model) {
+    loveDev.push(['Retrieval', love.model.retrieval], ['Embedding model', love.model.embedding]);
+    loveDev.push(['Ranking pipeline', love.model.rankingPipeline]);
+    loveDev.push(['Vector search', love.model.vectorSearch], ['Watched IDs in filter', love.model.watchedExcludedCount]);
+  }
+  love.seeds.forEach((seed, index) => {
+    loveDev.push([`Seed ${index + 1}`, seed.title]);
+    loveDev.push([`Seed ${index + 1} preference score`, seed.preferenceScore]);
+    loveDev.push([`Seed ${index + 1} weight`, seed.weight]);
+  });
 
   return (
     <div className="home-page">

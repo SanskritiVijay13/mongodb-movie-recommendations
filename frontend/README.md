@@ -43,32 +43,15 @@ The app will be available at `http://localhost:5173`
 
 ## Usage
 
-### Search Movies by Plot
-
-1. Click the "Search by Plot" tab
-2. Enter a description of the movie plot you're looking for
-3. Click "Search"
-4. Browse the results and click "Record Viewing" to track a movie
-
-### Get Recommendations
-
-1. Enter your customer ID in the header (default: `customer1`)
-2. Click the "Get Recommendation" tab
-3. Click "Get Recommendation" button
-4. View your personalized recommendation based on your viewing history
-5. Below that, the **Because you watched** row loads similar titles from your most recent viewing (refresh after recording new viewings)
-
-### Record a Viewing
-
-1. After finding a movie (via search or recommendation), click "Record Viewing"
-2. Check "Watched to the end" if you completed the movie
-3. Select your rating: Liked (👍), Neutral (😐), or Disliked (👎)
-4. Click "Record Viewing" to save
+1. Select a **Profile** in the navigation bar. The default ID is `customer1`. The home page automatically loads **Because you watched** and **We think you'll love these** when that profile has viewing history.
+2. Enter a plot or title in the navigation search and select **Search**. Open a movie card to see its details.
+3. Choose **Record viewing**, mark whether you finished the movie, and select **Liked**, **Neutral**, or **Disliked**. Choose **Record Viewing** to save. The home rows refresh after a successful save.
+4. Turn on **Developer Mode** to inspect measured client latency and any model, candidate count, or ranking information available for the current results.
 
 ## API Endpoints Used
 
 - `POST /find-by-plot` - Search movies by plot description
-- `GET /recommendation` - Get personalized recommendations
+- `GET /personalized-recommendations` - Load the multi-seed **We think you'll love these** row
 - `POST /because-you-watched` - Because you watched row (seed from customer history)
 - `POST /viewing` - Record a movie viewing
 

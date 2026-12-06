@@ -1,47 +1,28 @@
 # Roadmap
 
-Separate **shipped in this repo** from **planned**. Agents should not treat planned items as existing code.
+See [Architecture](ARCHITECTURE.md) for the implemented system and [Technical decisions](TECHNICAL_DECISIONS.md) for its design history.
 
-## Done (current implementation)
+## Completed
 
-| Capability | Where |
-|------------|--------|
-| Semantic / vector retrieval | Stored embeddings + `$vectorSearch` (`getRecommendation`); AutoEmbed on `fullplot` (search / because-you-watched) |
-| Hybrid search + `$rankFusion` | `src/endpoints/searchMovies.js` |
-| Voyage reranking (`rerank-2`) | `src/services/voyageReranker.js`; also inline in `getRecommendation.js` |
-| Viewing history capture | `POST /viewing` → customer `viewedMovies` (+ `viewings` collection) |
-| Basic personalised recommendation | `GET /recommendation` — favourite from history → similar movies → rerank → one result |
-| Because-you-watched API | `POST /because-you-watched` (no UI tab) |
-| React UI for search / recommend / record | `frontend/` |
-| Atlas embed trigger + vector index scripts | `Atlas/` |
-| Early eval + observability | `evaluation/` offline metrics; LangSmith traces on hybrid search + shared rerank |
+| Milestone | Shipped capability |
+| --- | --- |
+| Semantic and hybrid movie search | Title autocomplete and text search, AutoEmbed plot retrieval, native weighted rank fusion, and Voyage reranking. [Feature](features/semantic-movie-search.md) |
+| Viewing history | Record completion and ratings from movie details. MongoDB stores an event and updates the customer's bounded recent history transactionally. [Data model](ARCHITECTURE.md#mongodb-data-model) |
+| Because You Watched | Homepage row seeded from recent history. Vector pre-filtering excludes watched IDs before shortlist selection. [Feature](features/because-you-watched.md) · [Benchmark decision](decisions/001-vector-search-filtering.md) |
+| Single-favourite and multi-seed recommendations | The original endpoint remains the baseline. The homepage uses the genre-aware, weighted multi-seed row. [Feature](features/personalized-recommendations.md) |
+| Demo frontend and validation | Search page, homepage rows, profile selector, movie details, viewing recorder, and Developer Mode. Search evaluation utilities, saved filtering benchmarks, and partial LangSmith tracing are available. [Architecture](ARCHITECTURE.md#validation-sources) |
 
-Setup detail: [`README.md`](../README.md). Behaviour detail: [`ARCHITECTURE.md`](ARCHITECTURE.md).
+## Next milestone
 
-## Planned (remaining)
+Build a custom conversational agent harness from scratch alongside the existing search and recommendation routes. Establish a simple turn loop and a testable conversation entry point. Keep the first milestone independent of durable memory and textual taste profiles.
 
-Ordered product direction for a fuller Netflix-style experience. None of these are implemented as end-to-end product features yet.
+## Future milestones
 
-1. **Personalised recommendations (beyond today’s single favourite)**  
-   Richer ranking than “one favourite → one similar title” (multi-signal preference, rows/rails, stronger use of history). Build on `getRecommendation.js` / viewing model; do not assume a blank slate.
+1. **Tool calling** — expose existing search and recommendation capabilities through explicit tool schemas and validate their inputs and outputs.
+2. **Context engineering** — decide what current conversation state, tool results, and profile context the model receives at each turn.
+3. **Short-term memory** — carry recent turns and tool outcomes within a conversation.
+4. **Long-term memory** — define which user preferences should persist and how they can be retrieved and updated. Introduce textual taste profiles at this milestone.
+5. **LangGraph and checkpoints** — evaluate moving the proven harness into graph orchestration and persisting workflow state for resumable runs.
+6. **Agent evaluation** — build conversation fixtures, tool-selection checks, and repeatable checks for grounded recommendations, memory behaviour, and latency.
 
-2. **Netflix-style homepage**  
-   Multi-row discovery UI (trending, because-you-watched, genres, etc.). Frontend today is two tabs + a viewing modal.
-
-3. **Conversational recommendation agent**  
-   Natural-language dialogue that drives search/recommend actions. No chat agent in `src/` or `frontend/` today.
-
-4. **LangGraph integration**  
-   Graph-orchestrated agent workflows. Stack today is Express handlers + optional LangSmith tracing only.
-
-5. **Short-term and long-term memory**  
-   Session vs durable user memory for the agent. Today: capped `viewedMovies` on the customer doc (and optional `mostSimilar` cache on movies).
-
-6. **Evaluation, observability and guardrails**  
-   Expand beyond current offline scripts and LangSmith traces: broader eval harness, production observability, and safety/quality guardrails for agent and ranking paths.
-
-## Guidance for agents
-
-- Document and implement against **Done** unless the task explicitly targets a **Planned** item.
-- When starting a planned item, extend existing modules where they already cover part of the problem (especially items 1 and 6).
-- Keep new design notes in [`TECHNICAL_DECISIONS.md`](TECHNICAL_DECISIONS.md) when behaviour or stack choices change.
+The existing viewing history is recommendation input. The agent milestones describe capabilities still to be built.

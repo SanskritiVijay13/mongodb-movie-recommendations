@@ -23,11 +23,13 @@ function PosterCard({ movie, onOpen, developerMode }) {
         {!hasPoster && (
           <span className="poster-fallback-title">{movie?.title || 'No poster'}</span>
         )}
-        {developerMode && (movie?.rerankScore != null || movie?.vectorScore != null) && (
+        {developerMode && (movie?.rerankScore != null || movie?.vectorScore != null || movie?.fusedScore != null) && (
           <span className="poster-dev-badge">
             {movie.rerankScore != null
               ? `R ${Number(movie.rerankScore).toFixed(3)}`
-              : `V ${Number(movie.vectorScore).toFixed(3)}`}
+              : movie.vectorScore != null
+                ? `V ${Number(movie.vectorScore).toFixed(3)}`
+                : `F ${Number(movie.fusedScore).toFixed(3)}`}
           </span>
         )}
       </div>

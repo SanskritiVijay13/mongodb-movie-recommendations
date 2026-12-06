@@ -13,6 +13,7 @@ import getMovie from './endpoints/getMovie.js';
 import postViewing from './endpoints/postViewing.js';
 import getRecommendation from './endpoints/getRecommendation.js';
 import searchMovies from './endpoints/searchMovies.js';
+import getPersonalizedRecommendations from './endpoints/getPersonalizedRecommendations.js';
 import becauseYouWatched from './endpoints/becauseYouWatched.js';
 
 const app = express();
@@ -82,6 +83,7 @@ app.use(cors(corsOptions));
 app.get('/movie', getMovie);
 app.post('/viewing', postViewing);
 app.get('/recommendation', getRecommendation);
+app.get('/personalized-recommendations', getPersonalizedRecommendations);
 app.post('/find-by-plot', searchMovies);
 app.post('/because-you-watched', becauseYouWatched);
 

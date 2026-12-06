@@ -29,8 +29,9 @@ The application provides these endpoints:
 }
 ```
 
-- `POST /because-you-watched`. Pass `secret` as a query parameter and `movieId` in the JSON body. Returns similar movies using Automated Embedding and Voyage AI reranking.
-- `GET /recommendation`. The frontend Recommendations tab calls this endpoint with `customerId` and `secret`. It uses the customer's favourite movie plot as an AutoEmbed query and returns one recommendation.
+- `POST /because-you-watched`. Pass `secret` as a query parameter and `customerId`, `movieId`, or both in the JSON body. The home page sends the profile ID to load **Because you watched**. The endpoint returns similar movies using Automated Embedding and Voyage AI reranking.
+- `GET /recommendation`. Pass `customerId` and `secret` to get one recommendation based on the customer’s favourite movie. This is the single-favourite baseline.
+- `GET /personalized-recommendations`. Pass `customerId` and `secret` to load **We think you’ll love these**. Returns up to 10 movies from weighted AutoEmbed searches over up to three viewed titles.
 - `POST find-by-plot`. Provide query parameter for `secret` (must match the value set in the backend). Body contains the plot description:
 
 ```json
@@ -92,12 +93,13 @@ npm start
 
 ## Frontend Web Application
 
-A React single-page application is included in the `frontend/` directory that provides a user-friendly interface for:
-- **Searching movies by plot description** - Enter a plot and find matching movies using AI-powered vector search
-- **Getting personalized recommendations** - Receive movie suggestions based on viewing history
-- **Recording viewings** - Track watched movies with completion status and ratings (like/neutral/dislike)
+The MFLIX home page loads recommendations for the selected **Profile**, which defaults to `customer1`.
 
-![Movie recommendations web app. Shows that "Battle of The Planet of the Apes" is being recommended because "Dawn of the Planet of the Apes" is the customer's favourite move](public/images/frontend-app.png)
+- **Because you watched** shows similar titles based on your most recent viewing with a usable plot.
+- **We think you’ll love these** combines recommendations from up to three positively scored viewings, with preference for seeds that add a genre.
+- Use the navigation search to enter a title or describe a plot. The results page shows the top match and other matches.
+- Open a movie card, choose **Record viewing**, and save your completion status and rating. The home page refreshes its recommendations after you save. For a new profile, start by recording a viewing from search.
+- Turn on **Developer Mode** to see measured client latency and available retrieval and ranking details.
 
 ### Running the Frontend
 

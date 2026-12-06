@@ -12,6 +12,8 @@ function MovieDetailsModal({ movie, developerMode, onClose, onRecordViewing }) {
     ['Rerank position', movie.rerankPosition],
     ['Rank change', movie.rankChange],
     ['Fusion position', movie.fusionPosition],
+    ['Fused score', movie.fusedScore],
+    ['Fusion score details', movie.scoreDetails],
     ['Recommendation position', movie.recommendationPosition],
   ];
 

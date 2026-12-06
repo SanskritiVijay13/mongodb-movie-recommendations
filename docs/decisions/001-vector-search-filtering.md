@@ -1,8 +1,8 @@
-# ADR-001: Vector Search Pre-filtering vs Post-filtering
+# ADR-001 — Vector search pre-filtering versus post-filtering
 
-**Status:** Accepted; implementation verification pending  
-**Component:** Because You Watched recommendation engine  
-**Technologies:** MongoDB Atlas Vector Search, AutoEmbed, Voyage AI
+**Status** Accepted and implemented
+
+Applies to the Because You Watched recommendation engine in MongoDB Atlas and Voyage AI.
 
 ## 1. Context
 
@@ -109,11 +109,11 @@ All measured runs returned 10 recommendations under both approaches.
 - Eligible candidates increased from 19 to 49, an improvement of approximately 158%.
 - Reranker utilisation increased from 63.3% to 100%.
 - Similar-history recommendations shared seven of their top ten titles between approaches.
-- Local post-filtering latency was negligible, taking at most 1.33 ms.
-- Similar-history median end-to-end latency increased by 77 ms.
+- Local post-filtering work in the original post-filter baseline took at most 1.33 ms across measured runs.
+- Similar-history median vector latency rose from 378.51 to 389.24 ms and median rerank latency from 362.11 to 416.46 ms. Median end-to-end latency rose from 756.66 to 834.27 ms.
 - Voyage processed approximately 58% more tokens in the similar-history scenario.
 
-## 7. Design Decision
+## 7. Decision and Implementation
 
 Adopt pre-filtering as the default retrieval strategy while retaining defensive post-filtering.
 
@@ -125,6 +125,8 @@ Retain application-level eligibility checks for:
 - Seed movie exclusion.
 - Duplicate candidates.
 - Missing plots.
+
+The default is implemented in [the endpoint](../../src/endpoints/becauseYouWatched.js), with the required filter field in [the index definition](../../Atlas/vectorIndex.js). The benchmark retains both modes.
 
 The decision prioritises candidate availability and recommendation coverage over the observed modest increase in end-to-end latency.
 
@@ -152,23 +154,10 @@ However, the experiment does not establish that the newly returned movies are ob
 
 The benchmark used one seed movie and five fixed scenarios. Results should not be interpreted as universal performance characteristics of filtered vector search.
 
-## 9. Key Learnings
+## 9. Validation and supporting evidence
 
-- Vector search pre-filtering and regular MongoDB indexes have different indexing requirements.
-- ANN exploration budget and retrieval output limit are distinct parameters.
-- Retrieval quality constrains downstream reranking quality.
-- Candidate starvation is driven by overlap between retrieved results and exclusion sets.
-- Increasing candidate availability can increase downstream inference costs.
-- Architectural decisions should be validated against live system behaviour rather than documentation alone.
+Atlas reported the index as ready and queryable. BSON ObjectId equality returned just the seed, and the `$nin` probe returned 50 rows with both excluded IDs absent. The pre-filter comparison completed all 25 measured runs. Its timings include network and service work, and neither experiment supplies relevance labels.
 
-## 10. Supporting Evidence
-
-- `evaluation/benchmarkBecauseYouWatched.js`
-- `evaluation/post-filter-baseline/README.md`
-- `evaluation/post-filter-baseline/config.json`
-- `evaluation/post-filter-baseline/raw.json`
-- `evaluation/post-filter-baseline/summary.json`
-- `evaluation/pre-filter-benchmark/README.md`
-- `evaluation/pre-filter-benchmark/preflight.json`
-- `evaluation/pre-filter-benchmark/raw.json`
-- `evaluation/pre-filter-benchmark/summary.json`
+- [Benchmark runner](../../evaluation/benchmarkBecauseYouWatched.js)
+- [Post-filter baseline and rerun steps](../../evaluation/post-filter-baseline/README.md) · [Fixture](../../evaluation/post-filter-baseline/config.json) · [Raw](../../evaluation/post-filter-baseline/raw.json) · [Summary](../../evaluation/post-filter-baseline/summary.json)
+- [Pre-filter comparison](../../evaluation/pre-filter-benchmark/README.md) · [Index probes](../../evaluation/pre-filter-benchmark/preflight.json) · [Raw](../../evaluation/pre-filter-benchmark/raw.json) · [Summary](../../evaluation/pre-filter-benchmark/summary.json)
