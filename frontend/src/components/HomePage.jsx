@@ -2,33 +2,8 @@ import { useCallback, useEffect, useState } from 'react';
 import MovieRow from './MovieRow';
 import { timedFetch } from '../hooks/useTimedFetch';
 
-function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKey }) {
-  const [dismissed, setDismissed] = useState([]);
-  const [feedbackPending, setFeedbackPending] = useState(false);
-  const [feedbackError, setFeedbackError] = useState(null);
-  const [feedbackRevision, setFeedbackRevision] = useState(0);
-
-  async function updateDismissal(movie, dismiss) {
-    setFeedbackPending(true);
-    setFeedbackError(null);
-    try {
-      const { response, body } = await timedFetch(
-        `/api/movie-dismissal?secret=${encodeURIComponent(apiSecret)}`,
-        {
-          method: dismiss ? 'PUT' : 'DELETE',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ customerId, movieId: movie._id }),
-        }
-      );
-      if (!response.ok) throw new Error(body?.message || 'Could not update feedback.');
-      setDismissed(prev => dismiss ? [...prev, movie] : prev.filter(item => item._id !== movie._id));
-      setFeedbackRevision(revision => revision + 1);
-    } catch (error) {
-      setFeedbackError(error.message);
-    } finally {
-      setFeedbackPending(false);
-    }
-  }
+function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKey, feedback, updateDismissal }) {
+  const { dismissed = [], pending: feedbackPending, error: feedbackError, revision: feedbackRevision } = feedback;
 
   const [byw, setByw] = useState({
     loading: false,
@@ -185,7 +160,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
     return () => controller.abort();
   }, [loadLoveThese, refreshKey, feedbackRevision]);
 
-  const visibleMovies = movies => movies.filter(movie => !dismissed.some(item => item._id === movie._id));
+  const returnedIds = new Set([...byw.movies, ...love.movies].map(movie => movie._id));
 
   const bywTitle = byw.seed?.title
     ? `Because you watched ${byw.seed.title}`
@@ -240,7 +215,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
       </div>
 
       <div className="dismissal-notices" aria-live="polite">
-        {dismissed.map(movie => (
+        {dismissed.filter(movie => !returnedIds.has(movie._id)).map(movie => (
           <p key={movie._id}>
             Hidden: {movie.title}{' '}
             <button type="button" disabled={feedbackPending} onClick={() => updateDismissal(movie, false)}>
@@ -253,7 +228,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
 
       <MovieRow
         title={bywTitle}
-        movies={visibleMovies(byw.movies)}
+        movies={byw.movies}
         onDismiss={movie => updateDismissal(movie, true)}
         feedbackPending={feedbackPending}
         loading={byw.loading}
@@ -267,7 +242,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
       <MovieRow
         title="We think you'll love these"
         subtitle={loveSubtitle}
-        movies={visibleMovies(love.movies)}
+        movies={love.movies}
         onDismiss={movie => updateDismissal(movie, true)}
         feedbackPending={feedbackPending}
         loading={love.loading}

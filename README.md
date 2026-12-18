@@ -97,7 +97,7 @@ The MFLIX home page loads recommendations for the selected **Profile**, which de
 
 - **Because you watched** shows similar titles based on your most recent viewing with a usable plot.
 - **We think you’ll love these** combines recommendations from up to three positively scored viewings, with preference for seeds that add a genre.
-- **Not Interested** hides a movie from both rows for the selected profile. Use **Undo** during the same homepage visit to make the movie eligible again.
+- **Not Interested** hides a movie from both rows for the selected profile. Use **Undo** before reloading or leaving the app to make the movie eligible again.
 - Use the navigation search to enter a title or describe a plot. The results page shows the top match and other matches.
 - Open a movie card, choose **Record viewing**, and save your completion status and rating. The home page refreshes its recommendations after you save. For a new profile, start by recording a viewing from search.
 - Turn on **Developer Mode** to see measured client latency and available retrieval and ranking details.

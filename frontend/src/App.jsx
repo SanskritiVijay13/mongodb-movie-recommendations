@@ -4,6 +4,7 @@ import HomePage from './components/HomePage';
 import SearchPage from './components/SearchPage';
 import MovieDetailsModal from './components/MovieDetailsModal';
 import ViewingRecorder from './components/ViewingRecorder';
+import { timedFetch } from './hooks/useTimedFetch';
 import './App.css';
 
 const API_SECRET = import.meta.env.VITE_SECRET || 'secret123';
@@ -23,6 +24,41 @@ function App() {
   const [detailsMovie, setDetailsMovie] = useState(null);
   const [recordingMovie, setRecordingMovie] = useState(null);
   const [homeRefreshKey, setHomeRefreshKey] = useState(0);
+  const [feedbackByProfile, setFeedbackByProfile] = useState(() => new Map());
+
+  async function updateDismissal(movie, dismiss) {
+    const profile = customerId;
+    function updateFeedback(update) {
+      setFeedbackByProfile(prev => {
+        const next = new Map(prev);
+        next.set(profile, update(prev.get(profile) ?? { dismissed: [], revision: 0 }));
+        return next;
+      });
+    }
+
+    updateFeedback(prev => ({ ...prev, pending: true, error: null }));
+    try {
+      const { response, body } = await timedFetch(
+        `/api/movie-dismissal?secret=${encodeURIComponent(API_SECRET)}`,
+        {
+          method: dismiss ? 'PUT' : 'DELETE',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ customerId: profile, movieId: movie._id }),
+        }
+      );
+      if (!response.ok) throw new Error(body?.message || 'Could not update feedback.');
+      updateFeedback(prev => {
+        const dismissed = prev.dismissed.filter(item => item._id !== movie._id);
+        return {
+          dismissed: dismiss ? [...dismissed, movie] : dismissed,
+          revision: prev.revision + 1,
+          pending: false,
+        };
+      });
+    } catch (error) {
+      updateFeedback(prev => ({ ...prev, pending: false, error: error.message }));
+    }
+  }
 
   useEffect(() => {
     try {
@@ -81,6 +117,8 @@ function App() {
             developerMode={developerMode}
             onOpenMovie={handleOpenMovie}
             refreshKey={homeRefreshKey}
+            feedback={feedbackByProfile.get(customerId) ?? {}}
+            updateDismissal={updateDismissal}
           />
         )}
         {view === 'search' && (
