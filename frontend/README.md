@@ -47,7 +47,7 @@ The app will be available at `http://localhost:5173`
 2. Enter a plot or title in the navigation search and select **Search**. Open a movie card to see its details.
 3. Choose **Record viewing**, mark whether you finished the movie, and select **Liked**, **Neutral**, or **Disliked**. Choose **Record Viewing** to save. The home rows refresh after a successful save.
 4. Turn on **Developer Mode** to inspect measured client latency and any model, candidate count, or ranking information available for the current results.
-5. Choose **Not Interested** below a recommendation to hide that movie from both rows for the current profile. **Undo** is available until you reload or leave the app, even if you switch profiles and later return. Undo makes the movie eligible again without forcing it into the ranking.
+5. Choose **Not Interested** below a recommendation to hide that movie from both rows for the current profile for 30 days. **Undo** is available until you reload or leave the app, even if you switch profiles and later return. Expiry and Undo restore eligibility without forcing the movie into the ranking.
 
 ## API Endpoints Used
 

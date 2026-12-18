@@ -97,7 +97,7 @@ The MFLIX home page loads recommendations for the selected **Profile**, which de
 
 - **Because you watched** shows similar titles based on your most recent viewing with a usable plot.
 - **We think you’ll love these** combines recommendations from up to three positively scored viewings, with preference for seeds that add a genre.
-- **Not Interested** hides a movie from both rows for the selected profile. Use **Undo** before reloading or leaving the app to make the movie eligible again.
+- **Not Interested** hides a movie from both rows for the selected profile for 30 days. Use **Undo** before reloading or leaving the app to make it eligible sooner.
 - Use the navigation search to enter a title or describe a plot. The results page shows the top match and other matches.
 - Open a movie card, choose **Record viewing**, and save your completion status and rating. The home page refreshes its recommendations after you save. For a new profile, start by recording a viewing from search.
 - Turn on **Developer Mode** to see measured client latency and available retrieval and ranking details.
@@ -130,7 +130,7 @@ Run `npm test` with Node.js 20 or newer for the dismissal and undo HTTP regressi
 
 [Postman/Movies-local.postman_collection.json](Postman/Movies-local.postman_collection.json) contains a [Postman](https://www.postman.com/) collection that can be imported into Postman to test each of the endpoints.
 
-`PUT /movie-dismissal?secret=<secret>` dismisses a movie and `DELETE /movie-dismissal?secret=<secret>` undoes it. Both accept a JSON body with a string `customerId` and a 24-character hexadecimal `movieId`. Both return `204 No Content` on success, including if the requested state already holds.
+`PUT /movie-dismissal?secret=<secret>` dismisses a movie for 30 days and `DELETE /movie-dismissal?secret=<secret>` undoes it early. Both accept a JSON body with a string `customerId` and a 24-character hexadecimal `movieId`. Both return `204 No Content` on success. Repeating a dismissal while it is active does not extend its expiry.
 
 ## Key pieces of code
 ### Connecting the endpoints to MongoDB

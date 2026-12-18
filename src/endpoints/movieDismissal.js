@@ -1,6 +1,7 @@
 import { ObjectId } from 'mongodb';
 import config from '../config.js';
 import { getDB } from '../helpers/db.js';
+import { dismissalUpdate } from '../helpers/dismissals.js';
 
 export default async function movieDismissal(req, res) {
   if (!req.query.secret || req.query.secret !== config.secret) {
@@ -20,7 +21,7 @@ export default async function movieDismissal(req, res) {
     const dismiss = req.method === 'PUT';
     await customers.updateOne(
       { _id: customerId },
-      dismiss ? { $addToSet: { dismissedMovieIds: id } } : { $pull: { dismissedMovieIds: id } },
+      dismissalUpdate(id, dismiss),
       { upsert: dismiss }
     );
     return res.status(204).end();

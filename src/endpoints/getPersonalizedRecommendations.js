@@ -1,6 +1,7 @@
 import { ObjectId } from 'mongodb';
 import config from '../config.js';
 import { getDB } from '../helpers/db.js';
+import { activeDismissedIds } from '../helpers/dismissals.js';
 import { movieProjection } from './becauseYouWatched.js';
 
 const seedLimit = 3;
@@ -21,7 +22,7 @@ export default async function getPersonalizedRecommendations(req, res) {
     const movies = db.collection(config.moviesCollection);
     const customer = await db.collection(config.customerCollection).findOne(
       { _id: customerId },
-      { projection: { viewedMovies: 1, dismissedMovieIds: 1 } }
+      { projection: { viewedMovies: 1, movieDismissals: 1 } }
     );
     const history = (customer?.viewedMovies ?? []).flatMap(viewing => {
       const id = viewing.movieId?.$oid ?? viewing.movieId;
@@ -29,7 +30,7 @@ export default async function getPersonalizedRecommendations(req, res) {
     });
     const watched = new Map(history.map(({ movieId }) => [String(movieId), movieId]));
     const viewedIds = [...watched.values()];
-    const excludedIds = [...viewedIds, ...(customer?.dismissedMovieIds ?? [])];
+    const excludedIds = [...viewedIds, ...activeDismissedIds(customer)];
 
     const viewedMovies = viewedIds.length
       ? await movies.find({ _id: { $in: viewedIds } }, { projection: movieProjection }).toArray()

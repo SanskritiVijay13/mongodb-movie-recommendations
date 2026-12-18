@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { MongoClient, ObjectId } from 'mongodb';
 import config from '../../src/config.js';
 import getVoyageClient from '../../src/helpers/voyageai.js';
@@ -10,6 +11,19 @@ const movies = Array.from({ length: 60 }, (_, n) => ({
 }));
 const history = movies.slice(-3).map(movie => ({ movieId: movie._id, rating: 1 }));
 const profiles = new Map(['customer1', 'customer2'].map(name => [name, { viewedMovies: history }]));
+profiles.get('customer1').dismissedMovieIds = [id(1)];
+if (process.env.FIXTURE_CLOCK) {
+  Date.now = () => Number(readFileSync(process.env.FIXTURE_CLOCK, 'utf8'));
+}
+
+let realCustomers;
+if (process.env.FIXTURE_MONGODB_URI) {
+  const uri = process.env.FIXTURE_MONGODB_URI;
+  assert.match(uri, /^mongodb:\/\/127\.0\.0\.1:\d+$/);
+  const client = await new MongoClient(uri).connect();
+  realCustomers = client.db(`mflix_fixture_${process.pid}`).collection('customers');
+  await realCustomers.insertMany([...profiles].map(([_id, profile]) => ({ _id, ...profile })));
+}
 
 config.devPort = Number(process.env.FIXTURE_PORT || 13881);
 process.env.MONGODB_URI = 'mongodb://127.0.0.1:1';
@@ -23,7 +37,7 @@ getVoyageClient().rerank = async ({ documents }) => ({
 MongoClient.prototype.connect = async function () { return this; };
 MongoClient.prototype.db = () => ({
   collection(name) {
-    if (name === config.customerCollection) return {
+    if (name === config.customerCollection) return realCustomers ?? {
       async findOne({ _id }, { projection }) {
         const profile = profiles.get(_id);
         return profile && Object.fromEntries(Object.entries(profile).filter(([key]) => projection[key]));
@@ -32,11 +46,19 @@ MongoClient.prototype.db = () => ({
         if (!profiles.has(_id) && upsert) profiles.set(_id, {});
         const profile = profiles.get(_id);
         if (!profile) return;
-        const ids = profile.dismissedMovieIds ?? [];
-        const movieId = update.$addToSet?.dismissedMovieIds ?? update.$pull.dismissedMovieIds;
-        profile.dismissedMovieIds = update.$pull
-          ? ids.filter(id => !id.equals(movieId))
-          : ids.some(id => id.equals(movieId)) ? ids : [...ids, movieId];
+        const { movieDismissals } = update[0].$set;
+        const put = movieDismissals.$let;
+        const cond = (put?.vars.active ?? movieDismissals).$filter.cond;
+        const cutoff = (put ? cond : cond.$and[0]).$gt[1];
+        const removed = put ? null : cond.$and[1].$ne[1];
+        const entries = (profile.movieDismissals ?? [])
+          .filter(entry => entry.expiresAt > cutoff && !removed?.equals(entry.movieId));
+        if (put) {
+          const [entry] = put.in.$cond[2].$concatArrays[1];
+          if (!entries.some(item => item.movieId.equals(entry.movieId))) entries.push(entry);
+        }
+        profile.movieDismissals = entries;
+        delete profile[update[1].$unset];
       }
     };
     assert.equal(name, config.moviesCollection);

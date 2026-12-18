@@ -1,6 +1,7 @@
 import { ObjectId } from 'mongodb';
 import config from '../config.js';
 import { getDB } from '../helpers/db.js';
+import { activeDismissedIds } from '../helpers/dismissals.js';
 import runVoyageRerank from '../services/voyageReranker.js';
 
 const vectorSearchOptions = { limit: 50, numCandidates: 1000 };
@@ -46,9 +47,9 @@ export default async function becauseYouWatched(req, res) {
     if (customerId) {
       const customer = await db.collection(config.customerCollection).findOne(
         { _id: customerId },
-        { projection: { viewedMovies: 1, dismissedMovieIds: 1 } }
+        { projection: { viewedMovies: 1, movieDismissals: 1 } }
       );
-      dismissedIds = customer?.dismissedMovieIds ?? [];
+      dismissedIds = activeDismissedIds(customer);
       const viewedMovies = customer?.viewedMovies || [];
       if (viewedMovies.length === 0) {
         return res.status(404).json({ message: `No viewed movies for customer ${customerId}` });

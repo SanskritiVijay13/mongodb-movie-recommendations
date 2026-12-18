@@ -217,7 +217,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
       <div className="dismissal-notices" aria-live="polite">
         {dismissed.filter(movie => !returnedIds.has(movie._id)).map(movie => (
           <p key={movie._id}>
-            Hidden: {movie.title}{' '}
+            Dismissed: {movie.title}{' '}
             <button type="button" disabled={feedbackPending} onClick={() => updateDismissal(movie, false)}>
               Undo <span>{movie.title}</span>
             </button>

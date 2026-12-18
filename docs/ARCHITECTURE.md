@@ -25,7 +25,7 @@ The app uses the `sample_mflix` database by default. Collection names are config
 | Collection | Purpose | Document fields used by the app |
 | --- | --- | --- |
 | `movies` | Catalogue and search source | BSON `_id`, `title`, `fullplot`, `type`, `year`, `genres`, `directors`, `cast`, and poster metadata. The single-favourite baseline can store `mostSimilar { ids, lastUpdated, embeddingModel }`. Older documents can still contain `fullplot_embedding`. |
-| `customers` | Per-profile read model for recommendations | String `_id` and embedded `viewedMovies`, newest insertion first, capped at 50 entries. Each viewing carries a BSON `movieId`, a date, completion status, and rating. Optional `dismissedMovieIds` holds BSON IDs excluded by both homepage rows before vector retrieval limits. |
+| `customers` | Per-profile read model for recommendations | String `_id` and embedded `viewedMovies`, newest insertion first, capped at 50 entries. Each viewing carries a BSON `movieId`, a date, completion status, and rating. Optional `movieDismissals` contains BSON `movieId` and `expiresAt` pairs. Both rows exclude only entries with a future expiry before vector retrieval limits. |
 | `viewings` | Standalone viewing event history | Event `_id`, `customerId`, BSON `movieId`, `viewedAt`, `completed`, and `rating`. The recommendation handlers read the embedded customer history. |
 
 ```mermaid
@@ -40,6 +40,8 @@ flowchart LR
 ```
 
 The transaction keeps the event and the embedded history consistent. The embedded array bounds the data read for a recommendation. The standalone event collection preserves history outside that bounded array. The UI offers ratings of −1, 0, and 1 and a separate completion checkbox. [Viewing handler](../src/endpoints/postViewing.js)
+
+Dismissals expire after 30 elapsed days, with no cleanup job needed for eligibility. A dismissal or undo atomically prunes expired entries for that profile. Untimestamped legacy `dismissedMovieIds` become eligible immediately because their age is unknown; the next feedback write removes the old field.
 
 ## Search indexes and model integration
 
