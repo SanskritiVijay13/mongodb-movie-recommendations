@@ -75,6 +75,7 @@ function App() {
       <main className="mflix-main">
         {view === 'home' && (
           <HomePage
+            key={customerId}
             apiSecret={API_SECRET}
             customerId={customerId}
             developerMode={developerMode}

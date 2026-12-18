@@ -21,7 +21,7 @@ export default async function getPersonalizedRecommendations(req, res) {
     const movies = db.collection(config.moviesCollection);
     const customer = await db.collection(config.customerCollection).findOne(
       { _id: customerId },
-      { projection: { viewedMovies: 1 } }
+      { projection: { viewedMovies: 1, dismissedMovieIds: 1 } }
     );
     const history = (customer?.viewedMovies ?? []).flatMap(viewing => {
       const id = viewing.movieId?.$oid ?? viewing.movieId;
@@ -29,6 +29,7 @@ export default async function getPersonalizedRecommendations(req, res) {
     });
     const watched = new Map(history.map(({ movieId }) => [String(movieId), movieId]));
     const viewedIds = [...watched.values()];
+    const excludedIds = [...viewedIds, ...(customer?.dismissedMovieIds ?? [])];
 
     const viewedMovies = viewedIds.length
       ? await movies.find({ _id: { $in: viewedIds } }, { projection: movieProjection }).toArray()
@@ -48,7 +49,7 @@ export default async function getPersonalizedRecommendations(req, res) {
           index: config.moviesVectorIndex,
           path: 'fullplot',
           query: { text: seed.fullplot },
-          filter: { _id: { $nin: viewedIds }, type: 'movie' },
+          filter: { _id: { $nin: excludedIds }, type: 'movie' },
           ...vectorSearch
         }
       }];
@@ -60,7 +61,7 @@ export default async function getPersonalizedRecommendations(req, res) {
     ]).toArray();
 
     // Keep the fusion order while rechecking IDs and eligibility before applying the row limit.
-    const seen = new Set(watched.keys());
+    const seen = new Set(excludedIds.map(String));
     const recommendations = [];
     for (const movie of fused) {
       const id = String(movie._id);

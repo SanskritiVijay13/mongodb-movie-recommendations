@@ -40,13 +40,15 @@ export default async function becauseYouWatched(req, res) {
     const db = await getDB();
     const movies = db.collection(config.moviesCollection);
     let viewedIds = [];
+    let dismissedIds = [];
 
     // Customer history supplies exclusions even when the caller picks the seed movie.
     if (customerId) {
       const customer = await db.collection(config.customerCollection).findOne(
         { _id: customerId },
-        { projection: { viewedMovies: 1 } }
+        { projection: { viewedMovies: 1, dismissedMovieIds: 1 } }
       );
+      dismissedIds = customer?.dismissedMovieIds ?? [];
       const viewedMovies = customer?.viewedMovies || [];
       if (viewedMovies.length === 0) {
         return res.status(404).json({ message: `No viewed movies for customer ${customerId}` });
@@ -68,7 +70,7 @@ export default async function becauseYouWatched(req, res) {
       return res.status(400).json({ error: 'Movie does not have a fullplot' });
     }
 
-    return res.status(200).json(await recommendFromMovie(movies, watchedMovie, viewedIds));
+    return res.status(200).json(await recommendFromMovie(movies, watchedMovie, [...viewedIds, ...dismissedIds]));
   } catch (error) {
     console.error('Because You Watched error:', error);
     return res.status(500).json({

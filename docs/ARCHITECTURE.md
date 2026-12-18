@@ -25,7 +25,7 @@ The app uses the `sample_mflix` database by default. Collection names are config
 | Collection | Purpose | Document fields used by the app |
 | --- | --- | --- |
 | `movies` | Catalogue and search source | BSON `_id`, `title`, `fullplot`, `type`, `year`, `genres`, `directors`, `cast`, and poster metadata. The single-favourite baseline can store `mostSimilar { ids, lastUpdated, embeddingModel }`. Older documents can still contain `fullplot_embedding`. |
-| `customers` | Per-profile read model for recommendations | String `_id` and embedded `viewedMovies`, newest insertion first, capped at 50 entries. Each viewing carries a BSON `movieId`, a date, completion status, and rating. |
+| `customers` | Per-profile read model for recommendations | String `_id` and embedded `viewedMovies`, newest insertion first, capped at 50 entries. Each viewing carries a BSON `movieId`, a date, completion status, and rating. Optional `dismissedMovieIds` holds BSON IDs excluded by both homepage rows before vector retrieval limits. |
 | `viewings` | Standalone viewing event history | Event `_id`, `customerId`, BSON `movieId`, `viewedAt`, `completed`, and `rating`. The recommendation handlers read the embedded customer history. |
 
 ```mermaid

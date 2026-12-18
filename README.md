@@ -97,6 +97,7 @@ The MFLIX home page loads recommendations for the selected **Profile**, which de
 
 - **Because you watched** shows similar titles based on your most recent viewing with a usable plot.
 - **We think you’ll love these** combines recommendations from up to three positively scored viewings, with preference for seeds that add a genre.
+- **Not Interested** hides a movie from both rows for the selected profile. Use **Undo** during the same homepage visit to make the movie eligible again.
 - Use the navigation search to enter a title or describe a plot. The results page shows the top match and other matches.
 - Open a movie card, choose **Record viewing**, and save your completion status and rating. The home page refreshes its recommendations after you save. For a new profile, start by recording a viewing from search.
 - Turn on **Developer Mode** to see measured client latency and available retrieval and ranking details.
@@ -125,7 +126,11 @@ The frontend will be available at `http://localhost:5173`
 For more details, see [frontend/README.md](frontend/README.md).
 
 ## Testing the endpoints
+Run `npm test` with Node.js 20 or newer for the dismissal and undo HTTP regression. It starts the actual Express app with local MongoDB and Voyage boundary fixtures; no credentials or network services are required.
+
 [Postman/Movies-local.postman_collection.json](Postman/Movies-local.postman_collection.json) contains a [Postman](https://www.postman.com/) collection that can be imported into Postman to test each of the endpoints.
+
+`PUT /movie-dismissal?secret=<secret>` dismisses a movie and `DELETE /movie-dismissal?secret=<secret>` undoes it. Both accept a JSON body with a string `customerId` and a 24-character hexadecimal `movieId`. Both return `204 No Content` on success, including if the requested state already holds.
 
 ## Key pieces of code
 ### Connecting the endpoints to MongoDB

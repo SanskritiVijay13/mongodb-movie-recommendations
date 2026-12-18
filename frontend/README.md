@@ -47,6 +47,7 @@ The app will be available at `http://localhost:5173`
 2. Enter a plot or title in the navigation search and select **Search**. Open a movie card to see its details.
 3. Choose **Record viewing**, mark whether you finished the movie, and select **Liked**, **Neutral**, or **Disliked**. Choose **Record Viewing** to save. The home rows refresh after a successful save.
 4. Turn on **Developer Mode** to inspect measured client latency and any model, candidate count, or ranking information available for the current results.
+5. Choose **Not Interested** below a recommendation to hide that movie from both rows for the current profile. **Undo** is available on the homepage for dismissals made during that visit; it makes the movie eligible again without forcing it into the ranking.
 
 ## API Endpoints Used
 
@@ -54,6 +55,7 @@ The app will be available at `http://localhost:5173`
 - `GET /personalized-recommendations` - Load the multi-seed **We think you'll love these** row
 - `POST /because-you-watched` - Because you watched row (seed from customer history)
 - `POST /viewing` - Record a movie viewing
+- `PUT /movie-dismissal` and `DELETE /movie-dismissal` - Dismiss or undo for a profile
 
 ## Technology Stack
 
