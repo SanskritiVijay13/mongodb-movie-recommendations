@@ -9,6 +9,8 @@ function MovieRow({
   error,
   emptyMessage,
   onOpenMovie,
+  onDismiss,
+  feedbackPending,
   developerMode,
   devEntries = [],
 }) {
@@ -30,12 +32,27 @@ function MovieRow({
       {!loading && !error && movies.length > 0 && (
         <div className="movie-row-track">
           {movies.map((movie) => (
-            <PosterCard
-              key={movie._id || movie.title}
-              movie={movie}
-              onOpen={onOpenMovie}
-              developerMode={developerMode}
-            />
+            onDismiss && movie._id ? (
+              <div className="dismissible-poster" key={movie._id}>
+                <PosterCard movie={movie} onOpen={onOpenMovie} developerMode={developerMode} />
+                <button
+                  className="dismissal-action"
+                  type="button"
+                  aria-label={`Not Interested in ${movie.title}`}
+                  disabled={feedbackPending}
+                  onClick={() => onDismiss(movie)}
+                >
+                  Not Interested
+                </button>
+              </div>
+            ) : (
+              <PosterCard
+                key={movie._id || movie.title}
+                movie={movie}
+                onOpen={onOpenMovie}
+                developerMode={developerMode}
+              />
+            )
           ))}
         </div>
       )}

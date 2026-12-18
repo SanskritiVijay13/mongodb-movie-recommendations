@@ -16,6 +16,8 @@ import searchMovies from './endpoints/searchMovies.js';
 import getPersonalizedRecommendations from './endpoints/getPersonalizedRecommendations.js';
 import becauseYouWatched from './endpoints/becauseYouWatched.js';
 
+import movieDismissal from './endpoints/movieDismissal.js';
+
 const app = express();
 const ip = config.localDev ? config.devIP : config.productionIP;
 const port = config.localDev ? config.devPort : config.productionPort;
@@ -82,6 +84,8 @@ app.use(cors(corsOptions));
 // Routes
 app.get('/movie', getMovie);
 app.post('/viewing', postViewing);
+app.put('/movie-dismissal', movieDismissal);
+app.delete('/movie-dismissal', movieDismissal);
 app.get('/recommendation', getRecommendation);
 app.get('/personalized-recommendations', getPersonalizedRecommendations);
 app.post('/find-by-plot', searchMovies);

@@ -2,7 +2,9 @@ import { useCallback, useEffect, useState } from 'react';
 import MovieRow from './MovieRow';
 import { timedFetch } from '../hooks/useTimedFetch';
 
-function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKey }) {
+function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKey, feedback, updateDismissal }) {
+  const { dismissed = [], pending: feedbackPending, error: feedbackError, revision: feedbackRevision } = feedback;
+
   const [byw, setByw] = useState({
     loading: false,
     error: null,
@@ -20,7 +22,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
     latencyMs: null,
   });
 
-  const loadBecauseYouWatched = useCallback(async () => {
+  const loadBecauseYouWatched = useCallback(async (signal) => {
     if (!customerId) {
       setByw({
         loading: false,
@@ -40,11 +42,13 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
         `/api/because-you-watched?secret=${encodeURIComponent(apiSecret)}`,
         {
           method: 'POST',
+          signal,
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ customerId }),
         }
       );
 
+      if (signal.aborted) return;
       if (!response.ok) {
         setByw({
           loading: false,
@@ -74,6 +78,7 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
             : null,
       });
     } catch (err) {
+      if (signal.aborted) return;
       setByw({
         loading: false,
         error: err.message,
@@ -144,14 +149,18 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
   }, [apiSecret, customerId]);
 
   useEffect(() => {
-    loadBecauseYouWatched();
-  }, [loadBecauseYouWatched, refreshKey]);
+    const controller = new AbortController();
+    loadBecauseYouWatched(controller.signal);
+    return () => controller.abort();
+  }, [loadBecauseYouWatched, refreshKey, feedbackRevision]);
 
   useEffect(() => {
     const controller = new AbortController();
     loadLoveThese(controller.signal);
     return () => controller.abort();
-  }, [loadLoveThese, refreshKey]);
+  }, [loadLoveThese, refreshKey, feedbackRevision]);
+
+  const returnedIds = new Set([...byw.movies, ...love.movies].map(movie => movie._id));
 
   const bywTitle = byw.seed?.title
     ? `Because you watched ${byw.seed.title}`
@@ -205,9 +214,23 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
         </p>
       </div>
 
+      <div className="dismissal-notices" aria-live="polite">
+        {dismissed.filter(movie => !returnedIds.has(movie._id)).map(movie => (
+          <p key={movie._id}>
+            Dismissed: {movie.title}{' '}
+            <button type="button" disabled={feedbackPending} onClick={() => updateDismissal(movie, false)}>
+              Undo <span>{movie.title}</span>
+            </button>
+          </p>
+        ))}
+      </div>
+      {feedbackError && <p role="alert">{feedbackError}</p>}
+
       <MovieRow
         title={bywTitle}
         movies={byw.movies}
+        onDismiss={movie => updateDismissal(movie, true)}
+        feedbackPending={feedbackPending}
         loading={byw.loading}
         error={byw.error}
         emptyMessage={byw.empty}
@@ -220,6 +243,8 @@ function HomePage({ apiSecret, customerId, developerMode, onOpenMovie, refreshKe
         title="We think you'll love these"
         subtitle={loveSubtitle}
         movies={love.movies}
+        onDismiss={movie => updateDismissal(movie, true)}
+        feedbackPending={feedbackPending}
         loading={love.loading}
         error={love.error}
         emptyMessage={love.empty}
